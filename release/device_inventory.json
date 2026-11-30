@@ -13,8 +13,8 @@
       "days_remaining": 8,
       "protection_status": "ARMED_AND_ACTIVE",
       "registered_at": "30 Nov 2026",
-      "last_sync_timestamp": "2026-11-30T05:54:09.845563+00:00",
-      "last_sync_ist": "2026-11-30 11:24:09 IST"
+      "last_sync_timestamp": "2026-11-30T06:06:31.212056+00:00",
+      "last_sync_ist": "2026-11-30 11:36:31 IST"
     },
     "20afd7f03b9257d724c2985d": {
       "device_id": "20afd7f03b9257d724c2985d",
@@ -33,5 +33,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-11-30T05:54:09.845563+00:00"
+  "updated_at": "2026-11-30T06:06:31.212056+00:00"
 }
