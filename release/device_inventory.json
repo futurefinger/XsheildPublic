@@ -28,10 +28,10 @@
       "days_remaining": 0,
       "protection_status": "ARMED_AND_ACTIVE",
       "registered_at": "01 Dec 2026",
-      "last_sync_timestamp": "2026-12-01T12:10:39.495093+00:00",
-      "last_sync_ist": "2026-12-01 17:40:39 IST"
+      "last_sync_timestamp": "2026-12-01T12:24:00.917233+00:00",
+      "last_sync_ist": "2026-12-01 17:54:00 IST"
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-01T12:10:39.495093+00:00"
+  "updated_at": "2026-12-01T12:24:00.917233+00:00"
 }
