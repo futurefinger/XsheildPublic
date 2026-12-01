@@ -46,21 +46,21 @@
       "device_id": "967cf04dfd63daa34ec9066c",
       "os_version": "10.0.26100",
       "cpu_cores": 2,
-      "mac_address": "000D3A99C074",
+      "mac_address": "7CED8D1DA7BD",
       "eula_hash": "e37caf4494441fc575c562be0a470394b9e9824d3bf5779c3e492327547e0b3b",
       "digital_signature": "b26333d2ba4708ae7df809e18332e74f7e720edaa0150da1720e80052ba48303",
       "jurisdiction": "New Delhi, Delhi, India",
       "arbitration": "New Delhi, India (ACCEPTED)",
       "liability_cap": "INR 1,000 (ACCEPTED)",
-      "timestamp_utc": "2026-12-01T06:16:47Z",
-      "timestamp_ist": "2026-12-01 11:46:47 IST",
+      "timestamp_utc": "2026-12-01T06:16:50Z",
+      "timestamp_ist": "2026-12-01 11:46:50 IST",
       "legal_status": "FULLY_BOUND_AND_ENFORCEABLE",
       "user_email": "dev@futurefinger.com",
       "organization": "Future Finger Technologies Lab",
       "agent_version": "2.6.32",
       "agreement_version": "2026.1-DELHI-EXCLUSIVE",
-      "utc_timestamp": "2026-12-01 06:16:47 UTC",
-      "local_timestamp": "2026-12-01 06:16:47 (Local)",
+      "utc_timestamp": "2026-12-01 06:16:50 UTC",
+      "local_timestamp": "2026-12-01 06:16:50 (Local)",
       "computer_name": "runnervmop6rv",
       "username": "runneradmin",
       "os_platform": "Windows-2025Server-10.0.26100-SP0",
@@ -69,7 +69,7 @@
       "publisher": "Future Finger Technologies",
       "support_email": "futurefingerindia@gmail.com",
       "network_telemetry": {
-        "ip": "172.174.109.241",
+        "ip": "172.178.118.249",
         "city": "Oak Hill",
         "region": "Virginia",
         "country": "United States",
@@ -78,5 +78,5 @@
     }
   ],
   "total_enforceable_contracts": 3,
-  "last_audit_sync": "2026-12-01T06:16:47.301017+00:00"
+  "last_audit_sync": "2026-12-01T06:16:50.823758+00:00"
 }
