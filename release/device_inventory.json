@@ -10,11 +10,11 @@
       "agent_version": "2.6.32",
       "plan_tier": "TRIAL",
       "is_trial": true,
-      "days_remaining": 7,
+      "days_remaining": 6,
       "protection_status": "ARMED_AND_ACTIVE",
-      "registered_at": "01 Dec 2026",
-      "last_sync_timestamp": "2026-12-01T06:22:27.210733+00:00",
-      "last_sync_ist": "2026-12-01 11:52:27 IST"
+      "registered_at": "02 Dec 2026",
+      "last_sync_timestamp": "2026-12-02T05:06:12.831806+00:00",
+      "last_sync_ist": "2026-12-02 10:36:12 IST"
     },
     "20afd7f03b9257d724c2985d": {
       "device_id": "20afd7f03b9257d724c2985d",
@@ -33,5 +33,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-01T12:24:00.917233+00:00"
+  "updated_at": "2026-12-02T05:06:12.831806+00:00"
 }
