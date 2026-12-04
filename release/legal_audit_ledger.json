@@ -10,16 +10,16 @@
       "cpu_cores": 12,
       "mac_address": "30138B657C3D",
       "eula_hash": "e37caf4494441fc575c562be0a470394b9e9824d3bf5779c3e492327547e0b3b",
-      "digital_signature": "60c0ac5208be1dcf185ff70a73309342b9112f91e3eebe6550c8d9c1593d5682",
+      "digital_signature": "d028617da9269fd2a32370bca01c51b31d1266a23d8d5c56524847667a1f3767",
       "jurisdiction": "New Delhi, Delhi, India (ACCEPTED)",
       "arbitration": "New Delhi, India (ACCEPTED)",
       "liability_cap": "INR 1,000 (ACCEPTED)",
-      "timestamp_utc": "2026-12-04T12:30:24Z",
-      "timestamp_ist": "2026-12-04 18:00:24 IST",
+      "timestamp_utc": "2026-12-04T12:31:09Z",
+      "timestamp_ist": "2026-12-04 18:01:09 IST",
       "legal_status": "FULLY_BOUND_AND_ENFORCEABLE",
       "user_email": "hp@desktop-ave90gm.local",
       "organization": "Future Finger Technologies",
-      "agent_version": "2.6.34"
+      "agent_version": "2.6.35"
     },
     {
       "machine_name": "FUTURE-FIGNER-T",
@@ -78,5 +78,5 @@
     }
   ],
   "total_enforceable_contracts": 3,
-  "last_audit_sync": "2026-12-04T12:31:06.995761+00:00"
+  "last_audit_sync": "2026-12-04T12:31:09.630877+00:00"
 }
