@@ -4,12 +4,12 @@
   "os_platform": "Windows 11 (10.0.26200)",
   "architecture": "AMD64",
   "cpu_count": 2,
-  "agent_version": "2.6.34",
+  "agent_version": "2.6.35",
   "plan_tier": "TRIAL",
   "is_trial": true,
   "days_remaining": 0,
   "protection_status": "ARMED_AND_ACTIVE",
   "registered_at": "04 Dec 2026",
-  "last_sync_timestamp": "2026-12-04T12:30:51.461922+00:00",
-  "last_sync_ist": "2026-12-04 18:00:51 IST"
+  "last_sync_timestamp": "2026-12-04T14:05:50.349827+00:00",
+  "last_sync_ist": "2026-12-04 19:35:50 IST"
 }
