@@ -32,16 +32,26 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "2.6.36",
+      "agent_version": "2.6.38",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
       "protection_status": "ARMED_AND_ACTIVE",
+      "ui_health": {
+        "ui_status": "INITIALIZING",
+        "webview2_version": "158.0.4370.45",
+        "gpu_mode": "hardware",
+        "last_ui_load_ms": null,
+        "ipc_hang_count": 0,
+        "blank_screen_count": 0,
+        "slow_ipc_calls": [],
+        "recent_issues": []
+      },
       "registered_at": "05 Dec 2026",
-      "last_sync_timestamp": "2026-12-05T06:46:03.522784+00:00",
-      "last_sync_ist": "2026-12-05 12:16:03 IST"
+      "last_sync_timestamp": "2026-12-05T07:16:35.798689+00:00",
+      "last_sync_ist": "2026-12-05 12:46:35 IST"
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-05T06:53:57.980526+00:00"
+  "updated_at": "2026-12-05T07:16:35.798689+00:00"
 }
