@@ -4,19 +4,19 @@
       "key_code": "FFT-FREE-PRO",
       "plan": "PRO",
       "hostname": "DESKTOP-AVE90GM",
-      "activated_at": "2026-12-04T12:18:09.277912+00:00",
-      "agent_version": "2.6.34",
+      "activated_at": "2026-12-05T06:06:58.834657+00:00",
+      "agent_version": "2.6.35",
       "status": "ACTIVE"
     },
     "20afd7f03b9257d724c2985d": {
       "key_code": "FFT-FREE-PRO",
       "plan": "PRO",
       "hostname": "FUTURE-FIGNER-T",
-      "activated_at": "2026-12-04T11:38:17.655289+00:00",
-      "agent_version": "2.6.33",
+      "activated_at": "2026-12-05T06:06:57.238156+00:00",
+      "agent_version": "2.6.35",
       "status": "ACTIVE"
     }
   },
   "total_active_seats": 2,
-  "updated_at": "2026-12-04T12:18:09.277912+00:00"
+  "updated_at": "2026-12-05T06:06:58.834657+00:00"
 }

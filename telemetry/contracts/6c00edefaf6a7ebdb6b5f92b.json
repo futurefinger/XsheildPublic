@@ -2,18 +2,18 @@
   "machine_name": "DESKTOP-AVE90GM",
   "user_name": "HP",
   "device_id": "6c00edefaf6a7ebdb6b5f92b",
-  "os_version": "Windows 10.0.26200 (AMD64)",
+  "os_version": "Windows 10.0.26300 (AMD64)",
   "cpu_cores": 12,
   "mac_address": "30138B657C3D",
   "eula_hash": "e37caf4494441fc575c562be0a470394b9e9824d3bf5779c3e492327547e0b3b",
-  "digital_signature": "a17544b8160dfa824337c0016c1409167dd8bd0c16bee23477c3039b04a13398",
+  "digital_signature": "9cabe9fa7d7b1720d60bd2cda03b2374968c3d198899612e0527f9eaac2fc878",
   "jurisdiction": "New Delhi, Delhi, India (ACCEPTED)",
   "arbitration": "New Delhi, India (ACCEPTED)",
   "liability_cap": "INR 1,000 (ACCEPTED)",
-  "timestamp_utc": "2026-12-04T12:17:59Z",
-  "timestamp_ist": "2026-12-04 17:47:59 IST",
+  "timestamp_utc": "2026-12-05T06:06:49Z",
+  "timestamp_ist": "2026-12-05 11:36:49 IST",
   "legal_status": "FULLY_BOUND_AND_ENFORCEABLE",
   "user_email": "hp@desktop-ave90gm.local",
   "organization": "Future Finger Technologies",
-  "agent_version": "2.6.34"
+  "agent_version": "2.6.35"
 }
