@@ -1,15 +1,15 @@
 {
-    "tag": "v2.6.36",
-    "version": "2.6.36",
-    "release_name": "XSHEILD v2.6.36 Production Enterprise Release",
-    "published_at": "2026-12-05T06:20:00Z",
+    "tag": "v2.6.37",
+    "version": "2.6.37",
+    "release_name": "XSHEILD v2.6.37 Production Enterprise Release",
+    "published_at": "2026-12-05T06:28:00Z",
     "installer_file": "XSHEILD_Setup.exe",
-    "installer_sha256": "8c78ed46c65f0705b22924071b83974e0d7182cfa4ca8624ca25506b31219897",
-    "installer_size": 49975512,
+    "installer_sha256": "9cc00f62cb690967e37a4fe3a7bc6bf7e569c5c49f26b85965f1884a6b1b0b26",
+    "installer_size": 49977048,
     "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
     "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    "sha256": "8c78ed46c65f0705b22924071b83974e0d7182cfa4ca8624ca25506b31219897",
-    "portable_sha256": "f8c4d08aba8f702de32609722c39f0f3599c4cc8387fc54fccece726386bd483",
-    "size": 49975512,
-    "setup_sha256": "8c78ed46c65f0705b22924071b83974e0d7182cfa4ca8624ca25506b31219897"
+    "sha256": "9cc00f62cb690967e37a4fe3a7bc6bf7e569c5c49f26b85965f1884a6b1b0b26",
+    "portable_sha256": "e9c8ae5f44b37ca7ca5c809b34db292cf118ccfdcd55ead10666a0cc1316d835",
+    "size": 49977048,
+    "setup_sha256": "9cc00f62cb690967e37a4fe3a7bc6bf7e569c5c49f26b85965f1884a6b1b0b26"
 }
