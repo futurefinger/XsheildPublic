@@ -38,20 +38,77 @@
       "days_remaining": 0,
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
-        "ui_status": "INITIALIZING",
+        "ui_status": "IPC_TIMEOUT",
         "webview2_version": "158.0.4370.45",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": null,
-        "ipc_hang_count": 0,
+        "last_ui_load_ms": 1417.0,
+        "ipc_hang_count": 347,
         "blank_screen_count": 0,
-        "slow_ipc_calls": [],
-        "recent_issues": []
+        "slow_ipc_calls": [
+          {
+            "timestamp": "2026-12-05 13:04:05 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 44921.0
+          },
+          {
+            "timestamp": "2026-12-05 13:03:57 UTC",
+            "method": "get_security_posture_score",
+            "duration_ms": 42594.0
+          },
+          {
+            "timestamp": "2026-12-05 13:01:53 UTC",
+            "method": "get_security_posture_score",
+            "duration_ms": 39937.0
+          },
+          {
+            "timestamp": "2026-12-05 13:01:50 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 19578.0
+          },
+          {
+            "timestamp": "2026-12-05 12:59:39 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 18313.0
+          }
+        ],
+        "recent_issues": [
+          {
+            "timestamp": "2026-12-05 13:05:18 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "get_security_posture_score timed out (>5000ms) | {\"view\": \"dashboard\"}"
+          },
+          {
+            "timestamp": "2026-12-05 13:04:05 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_wifi_sentry_status() blocked for 44921.0ms"
+          },
+          {
+            "timestamp": "2026-12-05 13:03:57 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_security_posture_score() blocked for 42594.0ms"
+          },
+          {
+            "timestamp": "2026-12-05 13:03:19 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "get_security_posture_score timed out (>5000ms) | {\"view\": \"dashboard\"}"
+          },
+          {
+            "timestamp": "2026-12-05 13:03:14 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_system_telemetry took 2788ms | {\"view\": \"dashboard\"}"
+          }
+        ]
       },
-      "registered_at": "05 Dec 2026",
-      "last_sync_timestamp": "2026-12-05T07:16:35.798689+00:00",
-      "last_sync_ist": "2026-12-05 12:46:35 IST"
+      "registered_at": "06 Dec 2026",
+      "last_sync_timestamp": "2026-12-06T12:56:02.827384+00:00",
+      "last_sync_ist": "2026-12-06 18:26:02 IST"
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-05T07:16:35.798689+00:00"
+  "updated_at": "2026-12-06T12:56:02.827384+00:00"
 }
