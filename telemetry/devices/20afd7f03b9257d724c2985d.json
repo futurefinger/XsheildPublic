@@ -11,7 +11,7 @@
   "protection_status": "ARMED_AND_ACTIVE",
   "ui_health": {
     "ui_status": "IPC_TIMEOUT",
-    "webview2_version": "158.0.4370.45",
+    "webview2_version": "158.0.4370.61",
     "gpu_mode": "hardware",
     "last_ui_load_ms": 1417.0,
     "ipc_hang_count": 347,
@@ -76,7 +76,7 @@
       }
     ]
   },
-  "registered_at": "06 Dec 2026",
-  "last_sync_timestamp": "2026-12-06T12:56:02.827384+00:00",
-  "last_sync_ist": "2026-12-06 18:26:02 IST"
+  "registered_at": "07 Dec 2026",
+  "last_sync_timestamp": "2026-12-07T06:17:49.499060+00:00",
+  "last_sync_ist": "2026-12-07 11:47:49 IST"
 }
