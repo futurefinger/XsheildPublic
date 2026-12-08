@@ -1,15 +1,15 @@
 {
-    "tag": "v2.6.38",
-    "version": "2.6.38",
-    "release_name": "XSHEILD v2.6.38 \u2014 UI Freeze Elimination, WebView2 Auto-Recovery & Fleet UI Health Telemetry",
-    "published_at": "2026-12-05T06:52:09Z",
+    "tag": "v2.6.39",
+    "version": "2.6.39",
+    "release_name": "XSHEILD v2.6.39 \u2014 SystemCleaner Auto-Shield Fix, Store AppExecLink Fix, VSIX Staging Filter & 300/300 Test Integrity",
+    "published_at": "2026-12-08T07:24:37Z",
     "installer_file": "XSHEILD_Setup.exe",
-    "installer_sha256": "6743c49c7fcbd240c1b5348634aeab36046046cd918e18e4fe30e7ac2e26037d",
-    "installer_size": 50017496,
+    "installer_sha256": "aff032069ffe3fa5ad43e5bd106ca252789e976bb5f7f13e7b3c61e37f58d44a",
+    "installer_size": 50043608,
     "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
     "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    "sha256": "6743c49c7fcbd240c1b5348634aeab36046046cd918e18e4fe30e7ac2e26037d",
-    "portable_sha256": "ae107025eed2553de367584973fa2f745d080758f91a0991daeaf31f8fd5e2dd",
-    "size": 50017496,
-    "setup_sha256": "6743c49c7fcbd240c1b5348634aeab36046046cd918e18e4fe30e7ac2e26037d"
+    "sha256": "aff032069ffe3fa5ad43e5bd106ca252789e976bb5f7f13e7b3c61e37f58d44a",
+    "portable_sha256": "1f06b067e67bbec9cc7adedabb6a432086e2d050b79c3fe0a39b68f35d96fc85",
+    "size": 50043608,
+    "setup_sha256": "aff032069ffe3fa5ad43e5bd106ca252789e976bb5f7f13e7b3c61e37f58d44a"
 }
