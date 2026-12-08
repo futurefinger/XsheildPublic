@@ -7,19 +7,26 @@
   "agent_version": "2.6.38",
   "plan_tier": "TRIAL",
   "is_trial": true,
-  "days_remaining": 1,
+  "days_remaining": 0,
   "protection_status": "ARMED_AND_ACTIVE",
   "ui_health": {
     "ui_status": "HEALTHY",
-    "webview2_version": "158.0.4370.45",
+    "webview2_version": "158.0.4370.61",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 697.0,
+    "last_ui_load_ms": 575.0,
     "ipc_hang_count": 0,
     "blank_screen_count": 0,
     "slow_ipc_calls": [],
-    "recent_issues": []
+    "recent_issues": [
+      {
+        "timestamp": "2026-12-07 04:29:33 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_system_telemetry took 2986ms | {\"view\": \"dashboard\"}"
+      }
+    ]
   },
-  "registered_at": "07 Dec 2026",
-  "last_sync_timestamp": "2026-12-07T04:13:23.730682+00:00",
-  "last_sync_ist": "2026-12-07 09:43:23 IST"
+  "registered_at": "08 Dec 2026",
+  "last_sync_timestamp": "2026-12-08T05:58:52.459220+00:00",
+  "last_sync_ist": "2026-12-08 11:28:52 IST"
 }
