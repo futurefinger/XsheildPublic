@@ -7,7 +7,7 @@
       "os_platform": "Windows 11 (10.0.26300)",
       "architecture": "AMD64",
       "cpu_count": 12,
-      "agent_version": "2.6.38",
+      "agent_version": "2.6.39",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
@@ -16,11 +16,29 @@
         "ui_status": "HEALTHY",
         "webview2_version": "158.0.4370.61",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": 575.0,
+        "last_ui_load_ms": 844.0,
         "ipc_hang_count": 0,
         "blank_screen_count": 0,
-        "slow_ipc_calls": [],
+        "slow_ipc_calls": [
+          {
+            "timestamp": "2026-12-08 07:26:04 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 3516.0
+          }
+        ],
         "recent_issues": [
+          {
+            "timestamp": "2026-12-08 07:26:04 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_wifi_sentry_status took 3522ms | {\"view\": \"dashboard\"}"
+          },
+          {
+            "timestamp": "2026-12-08 07:26:04 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_wifi_sentry_status() blocked for 3516.0ms"
+          },
           {
             "timestamp": "2026-12-07 04:29:33 UTC",
             "code": "SLOW_IPC",
@@ -30,8 +48,8 @@
         ]
       },
       "registered_at": "08 Dec 2026",
-      "last_sync_timestamp": "2026-12-08T05:58:52.459220+00:00",
-      "last_sync_ist": "2026-12-08 11:28:52 IST"
+      "last_sync_timestamp": "2026-12-08T07:29:51.984223+00:00",
+      "last_sync_ist": "2026-12-08 12:59:51 IST"
     },
     "20afd7f03b9257d724c2985d": {
       "device_id": "20afd7f03b9257d724c2985d",
@@ -117,5 +135,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-08T06:00:18.658865+00:00"
+  "updated_at": "2026-12-08T07:29:51.984223+00:00"
 }
