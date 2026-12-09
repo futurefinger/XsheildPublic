@@ -79,7 +79,7 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "2.6.44",
+      "agent_version": "2.6.45",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
@@ -152,10 +152,10 @@
         ]
       },
       "registered_at": "09 Dec 2026",
-      "last_sync_timestamp": "2026-12-09T09:27:59.978362+00:00",
-      "last_sync_ist": "2026-12-09 14:57:59 IST"
+      "last_sync_timestamp": "2026-12-09T09:47:24.599981+00:00",
+      "last_sync_ist": "2026-12-09 15:17:24 IST"
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-09T09:29:46.394986+00:00"
+  "updated_at": "2026-12-09T09:47:24.599981+00:00"
 }
