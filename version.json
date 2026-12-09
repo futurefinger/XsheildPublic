@@ -1,15 +1,15 @@
 {
-    "tag": "v2.6.44",
-    "version": "2.6.44",
-    "release_name": "XSHEILD v2.6.44 \u2014 100% In-App Bottom-Right Buy Now & WebView2 Checkout Containment",
-    "published_at": "2026-12-09T09:06:51Z",
+    "tag": "v2.6.45",
+    "version": "2.6.45",
+    "release_name": "XSHEILD v2.6.45 \u2014 Bridge Logger Fix & In-App Razorpay Return Status Rectified",
+    "published_at": "2026-12-09T09:35:42Z",
     "installer_file": "XSHEILD_Setup.exe",
-    "installer_sha256": "2c7b152fbfb9285fb55da56197090bb916141f37b6dc758fae546ace8c6607f3",
-    "installer_size": 50084568,
+    "installer_sha256": "a7aec857a4d285d3419003112be3ce9d32e8711df0788a99402bf707ee2a89c1",
+    "installer_size": 50084056,
     "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
     "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    "sha256": "2c7b152fbfb9285fb55da56197090bb916141f37b6dc758fae546ace8c6607f3",
-    "portable_sha256": "10fa1280ee1e2f4061d66b31bf0702a832921fb754b5775b3d8181fcb1615234",
-    "size": 50084568,
-    "setup_sha256": "2c7b152fbfb9285fb55da56197090bb916141f37b6dc758fae546ace8c6607f3"
+    "sha256": "a7aec857a4d285d3419003112be3ce9d32e8711df0788a99402bf707ee2a89c1",
+    "portable_sha256": "2f72f5b613010f8aedf6dc2bf1f60bbb7b75341622d5295d1a560e674427a1e9",
+    "size": 50084056,
+    "setup_sha256": "a7aec857a4d285d3419003112be3ce9d32e8711df0788a99402bf707ee2a89c1"
 }
