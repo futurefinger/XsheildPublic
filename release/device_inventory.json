@@ -79,7 +79,7 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "2.6.43",
+      "agent_version": "2.6.44",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
@@ -88,74 +88,74 @@
         "ui_status": "HEALTHY",
         "webview2_version": "158.0.4370.61",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": 7974.0,
-        "ipc_hang_count": 362,
+        "last_ui_load_ms": 5527.0,
+        "ipc_hang_count": 397,
         "blank_screen_count": 0,
         "slow_ipc_calls": [
           {
-            "timestamp": "2026-12-09 08:33:20 UTC",
-            "method": "get_wifi_sentry_status",
-            "duration_ms": 14578.0
-          },
-          {
-            "timestamp": "2026-12-09 08:33:08 UTC",
+            "timestamp": "2026-12-09 09:25:20 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 10625.0
+            "duration_ms": 50265.0
           },
           {
-            "timestamp": "2026-12-09 08:31:32 UTC",
+            "timestamp": "2026-12-09 09:24:56 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 19344.0
+          },
+          {
+            "timestamp": "2026-12-09 09:23:01 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 16796.0
+          },
+          {
+            "timestamp": "2026-12-09 09:23:01 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 33578.0
+            "duration_ms": 29844.0
           },
           {
-            "timestamp": "2026-12-09 08:31:24 UTC",
+            "timestamp": "2026-12-09 09:21:26 UTC",
             "method": "get_wifi_sentry_status",
-            "duration_ms": 21281.0
-          },
-          {
-            "timestamp": "2026-12-09 08:29:19 UTC",
-            "method": "get_wifi_sentry_status",
-            "duration_ms": 14890.0
+            "duration_ms": 47078.0
           }
         ],
         "recent_issues": [
           {
-            "timestamp": "2026-12-09 08:33:20 UTC",
+            "timestamp": "2026-12-09 09:25:36 UTC",
             "code": "SLOW_IPC",
             "severity": "WARNING",
-            "detail": "get_wifi_sentry_status() blocked for 14578.0ms"
+            "detail": "get_wifi_sentry_status took 4947ms | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-09 08:33:08 UTC",
+            "timestamp": "2026-12-09 09:25:20 UTC",
             "code": "SLOW_IPC",
             "severity": "WARNING",
-            "detail": "get_security_posture_score() blocked for 10625.0ms"
+            "detail": "get_security_posture_score() blocked for 50265.0ms"
           },
           {
-            "timestamp": "2026-12-09 08:33:04 UTC",
+            "timestamp": "2026-12-09 09:24:56 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_wifi_sentry_status() blocked for 19344.0ms"
+          },
+          {
+            "timestamp": "2026-12-09 09:24:36 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
             "detail": "get_security_posture_score timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-09 08:31:32 UTC",
+            "timestamp": "2026-12-09 09:23:01 UTC",
             "code": "SLOW_IPC",
             "severity": "WARNING",
-            "detail": "get_security_posture_score() blocked for 33578.0ms"
-          },
-          {
-            "timestamp": "2026-12-09 08:31:24 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "get_wifi_sentry_status() blocked for 21281.0ms"
+            "detail": "get_wifi_sentry_status() blocked for 16796.0ms"
           }
         ]
       },
       "registered_at": "09 Dec 2026",
-      "last_sync_timestamp": "2026-12-09T08:35:58.776166+00:00",
-      "last_sync_ist": "2026-12-09 14:05:58 IST"
+      "last_sync_timestamp": "2026-12-09T09:27:59.978362+00:00",
+      "last_sync_ist": "2026-12-09 14:57:59 IST"
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-09T08:55:45.089687+00:00"
+  "updated_at": "2026-12-09T09:27:59.978362+00:00"
 }
