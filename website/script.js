@@ -832,7 +832,8 @@
       } else {
         const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
         const lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-        if (tz.includes('London') || lang.endsWith('gb')) detectedCurrency = 'GBP';
+        if (tz.includes('Kolkata') || tz.includes('Calcutta') || lang.endsWith('-in') || lang.startsWith('hi')) detectedCurrency = 'INR';
+        else if (tz.includes('London') || lang.endsWith('gb')) detectedCurrency = 'GBP';
         else if (tz.includes('Dubai') || lang.endsWith('ae')) detectedCurrency = 'AED';
         else if (tz.includes('Singapore') || lang.endsWith('sg')) detectedCurrency = 'SGD';
         else if (tz.includes('Tokyo') || lang.endsWith('jp') || lang.startsWith('ja')) detectedCurrency = 'JPY';
@@ -840,8 +841,7 @@
         else if (tz.includes('Toronto') || tz.includes('Vancouver') || lang.endsWith('ca')) detectedCurrency = 'CAD';
         else if (tz.includes('Riyadh') || lang.endsWith('sa')) detectedCurrency = 'SAR';
         else if (tz.includes('Berlin') || tz.includes('Paris') || tz.includes('Rome') || tz.includes('Madrid') || tz.includes('Amsterdam') || ['de','fr','it','es','nl'].some(l => lang.startsWith(l))) detectedCurrency = 'EUR';
-        else if (tz.includes('America') || tz.includes('New_York') || tz.includes('Chicago') || tz.includes('Los_Angeles') || lang.endsWith('us')) detectedCurrency = 'USD';
-        else if (tz.includes('Kolkata') || tz.includes('Calcutta') || lang.endsWith('in') || lang.startsWith('hi')) detectedCurrency = 'INR';
+        else if (tz.includes('America') || tz.includes('New_York') || tz.includes('Chicago') || tz.includes('Los_Angeles')) detectedCurrency = 'USD';
       }
     } catch (e) {}
 
