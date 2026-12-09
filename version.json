@@ -1,15 +1,15 @@
 {
-    "tag": "v2.6.41",
-    "version": "2.6.41",
-    "release_name": "XSHEILD v2.6.41 \u2014 Direct Razorpay Web Pricing & Seamless In-App Checkout Flow",
-    "published_at": "2026-12-09T07:42:12Z",
+    "tag": "v2.6.42",
+    "version": "2.6.42",
+    "release_name": "XSHEILD v2.6.42 \u2014 100% In-App Embedded Razorpay Checkout (Zero External Browser)",
+    "published_at": "2026-12-09T07:55:20Z",
     "installer_file": "XSHEILD_Setup.exe",
-    "installer_sha256": "302bee4fcf30dc33fd37f3af06bca00b7ecb81996e1417788b66d92512b5c89d",
-    "installer_size": 50042072,
+    "installer_sha256": "4e619c0aea836baf7887d1e13179b66dbc56f706fb6189c72b7e182bbf22fb18",
+    "installer_size": 50048216,
     "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
     "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    "sha256": "302bee4fcf30dc33fd37f3af06bca00b7ecb81996e1417788b66d92512b5c89d",
-    "portable_sha256": "768490878a8432a081732d4342cb325fcd2bdd1f7db45ca30a3bcec797eb0379",
-    "size": 50042072,
-    "setup_sha256": "302bee4fcf30dc33fd37f3af06bca00b7ecb81996e1417788b66d92512b5c89d"
+    "sha256": "4e619c0aea836baf7887d1e13179b66dbc56f706fb6189c72b7e182bbf22fb18",
+    "portable_sha256": "5b198506a531ec1d2621740dcf83a4f89cedbb9b4211919ec70080708bbbc2fb",
+    "size": 50048216,
+    "setup_sha256": "4e619c0aea836baf7887d1e13179b66dbc56f706fb6189c72b7e182bbf22fb18"
 }
