@@ -4,22 +4,39 @@
   "records": [
     {
       "machine_name": "DESKTOP-AVE90GM",
-      "user_name": "HP",
+      "user_name": "Dev User",
       "device_id": "6c00edefaf6a7ebdb6b5f92b",
-      "os_version": "Windows 10.0.26300 (AMD64)",
+      "os_version": "10.0.26300",
       "cpu_cores": 12,
       "mac_address": "30138B657C3D",
       "eula_hash": "e37caf4494441fc575c562be0a470394b9e9824d3bf5779c3e492327547e0b3b",
-      "digital_signature": "70552e966e75d740acf739b272d0546450dfed7737b14954b1b7cc044ab28cd7",
-      "jurisdiction": "New Delhi, Delhi, India (ACCEPTED)",
+      "digital_signature": "50ec0b55c26a97a25db1bc9a67a9d4d6ef11f6147888bd1b74678c35c665310c",
+      "jurisdiction": "New Delhi, Delhi, India",
       "arbitration": "New Delhi, India (ACCEPTED)",
       "liability_cap": "INR 1,000 (ACCEPTED)",
-      "timestamp_utc": "2026-12-09T08:55:55Z",
-      "timestamp_ist": "2026-12-09 14:25:55 IST",
+      "timestamp_utc": "2026-12-09T09:04:04Z",
+      "timestamp_ist": "2026-12-09 14:34:04 IST",
       "legal_status": "FULLY_BOUND_AND_ENFORCEABLE",
-      "user_email": "hp@desktop-ave90gm.local",
-      "organization": "Future Finger Technologies",
-      "agent_version": "2.6.43"
+      "user_email": "dev@futurefinger.com",
+      "organization": "Future Finger Technologies Lab",
+      "agent_version": "2.6.43",
+      "agreement_version": "2026.1-DELHI-EXCLUSIVE",
+      "utc_timestamp": "2026-12-09 09:04:03 UTC",
+      "local_timestamp": "2026-12-09 14:34:03 (Local)",
+      "computer_name": "DESKTOP-AVE90GM",
+      "username": "HP",
+      "os_platform": "Windows-11-10.0.26300-SP0",
+      "machine_arch": "AMD64",
+      "processor": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+      "publisher": "Future Finger Technologies",
+      "support_email": "futurefingerindia@gmail.com",
+      "network_telemetry": {
+        "ip": "2401:4900:893f:2993:990f:72b2:d93f:d6dd",
+        "city": "Noida",
+        "region": "Uttar Pradesh",
+        "country": "India",
+        "org": "Bharti Airtel Limited"
+      }
     },
     {
       "machine_name": "FUTURE-FIGNER-T",
@@ -78,5 +95,5 @@
     }
   ],
   "total_enforceable_contracts": 3,
-  "last_audit_sync": "2026-12-09T08:55:55.590984+00:00"
+  "last_audit_sync": "2026-12-09T09:04:04.533506+00:00"
 }
