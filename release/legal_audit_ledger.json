@@ -14,15 +14,15 @@
       "jurisdiction": "New Delhi, Delhi, India",
       "arbitration": "New Delhi, India (ACCEPTED)",
       "liability_cap": "INR 1,000 (ACCEPTED)",
-      "timestamp_utc": "2026-12-09T09:04:04Z",
-      "timestamp_ist": "2026-12-09 14:34:04 IST",
+      "timestamp_utc": "2026-12-09T09:05:18Z",
+      "timestamp_ist": "2026-12-09 14:35:18 IST",
       "legal_status": "FULLY_BOUND_AND_ENFORCEABLE",
       "user_email": "dev@futurefinger.com",
       "organization": "Future Finger Technologies Lab",
-      "agent_version": "2.6.43",
+      "agent_version": "2.6.44",
       "agreement_version": "2026.1-DELHI-EXCLUSIVE",
-      "utc_timestamp": "2026-12-09 09:04:03 UTC",
-      "local_timestamp": "2026-12-09 14:34:03 (Local)",
+      "utc_timestamp": "2026-12-09 09:05:17 UTC",
+      "local_timestamp": "2026-12-09 14:35:17 (Local)",
       "computer_name": "DESKTOP-AVE90GM",
       "username": "HP",
       "os_platform": "Windows-11-10.0.26300-SP0",
@@ -95,5 +95,5 @@
     }
   ],
   "total_enforceable_contracts": 3,
-  "last_audit_sync": "2026-12-09T09:04:04.533506+00:00"
+  "last_audit_sync": "2026-12-09T09:05:18.396984+00:00"
 }
