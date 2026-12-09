@@ -860,6 +860,15 @@
       const pFleet = curData.plans.fleet;
       const pLife = curData.plans.lifetime;
 
+      const rzpCheckoutUrl = 'https://razorpay.me/@futurefingertechnologies';
+      window.onWebRazorpayClick = function (planLabel, amountLabel) {
+        const banner = document.getElementById('web-rzp-checkout-bar') || document.getElementById('web-rzp-checkout-banner');
+        if (banner) {
+          banner.style.display = 'block';
+          banner.innerHTML = `<strong>Opening Razorpay Secure Checkout for ${planLabel} (${amountLabel})...</strong> Complete payment on <a href="${rzpCheckoutUrl}" target="_blank" rel="noopener noreferrer" style="color:#00F0FF;font-weight:700;">razorpay.me/@futurefingertechnologies</a> using UPI, Cards, or NetBanking.`;
+        }
+      };
+
       // Update Pro card
       const elProCur = document.getElementById('web-pro-currency');
       const elProPrice = document.getElementById('web-pro-price');
@@ -869,7 +878,10 @@
       if (elProPrice) elProPrice.innerText = pPro.price;
       if (elProPeriod) elProPeriod.innerText = pPro.period;
       if (elProBtn) {
-        elProBtn.setAttribute('href', `mailto:futurefingerindia@gmail.com?subject=XShield%20Pro%20Purchase%20Inquiry&body=Hi%2C%20I%20want%20to%20purchase%20XShield%20Pro%20(${encodeURIComponent(pPro.inquiryText)})%20to%20Unlock%20Full%20Security.`);
+        elProBtn.setAttribute('href', rzpCheckoutUrl);
+        elProBtn.setAttribute('target', '_blank');
+        elProBtn.setAttribute('rel', 'noopener noreferrer');
+        elProBtn.setAttribute('title', `Pay ${pPro.inquiryText} securely on Razorpay`);
       }
 
       // Update Fleet card
@@ -881,7 +893,10 @@
       if (elFleetPrice) elFleetPrice.innerText = pFleet.price;
       if (elFleetPeriod) elFleetPeriod.innerText = pFleet.period;
       if (elFleetBtn) {
-        elFleetBtn.setAttribute('href', `mailto:futurefingerindia@gmail.com?subject=XShield%20Enterprise%20Fleet%20Order&body=Hi%2C%20I%20want%20to%20deploy%20XShield%20Fleet%20Enterprise%20(${encodeURIComponent(pFleet.inquiryText)})%20to%20Unlock%20Full%20Security.`);
+        elFleetBtn.setAttribute('href', rzpCheckoutUrl);
+        elFleetBtn.setAttribute('target', '_blank');
+        elFleetBtn.setAttribute('rel', 'noopener noreferrer');
+        elFleetBtn.setAttribute('title', `Pay ${pFleet.inquiryText} securely on Razorpay`);
       }
 
       // Update Lifetime card
@@ -893,7 +908,10 @@
       if (elLifePrice) elLifePrice.innerText = pLife.price;
       if (elLifePeriod) elLifePeriod.innerText = pLife.period;
       if (elLifeBtn) {
-        elLifeBtn.setAttribute('href', `mailto:futurefingerindia@gmail.com?subject=XShield%20Lifetime%20Sovereign%20Order&body=Hi%2C%20I%20want%20to%20purchase%20XShield%20Lifetime%20Sovereign%20(${encodeURIComponent(pLife.inquiryText)})%20to%20Unlock%20Full%20Security.`);
+        elLifeBtn.setAttribute('href', rzpCheckoutUrl);
+        elLifeBtn.setAttribute('target', '_blank');
+        elLifeBtn.setAttribute('rel', 'noopener noreferrer');
+        elLifeBtn.setAttribute('title', `Pay ${pLife.inquiryText} securely on Razorpay`);
       }
     }
 
