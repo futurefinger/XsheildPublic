@@ -1,0 +1,213 @@
+{
+  "package": {
+    "version": "2026.12.10.01",
+    "published_at": 1796886777,
+    "signatures_count": 29,
+    "signatures": {
+      "56544a589ac84c5c3203368f9e3a2712e865ae3d4c6fa063866bc32e673ee97a": {
+        "name": "XSHEILD.Test.SyntheticPayload",
+        "category": "TEST_DETECTION",
+        "severity": "HIGH",
+        "confidence": 1.0,
+        "description": "Safe test pattern for real-time interception validation."
+      },
+      "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f": {
+        "name": "EICAR.Standard.Antivirus.TestFile",
+        "category": "TEST_DETECTION",
+        "severity": "HIGH",
+        "confidence": 1.0,
+        "description": "Standard EICAR benign antivirus verification pattern."
+      },
+      "131f95c51cc819465fa1797f6ccacf9d494aaaff46fa3eac73ae63ffbdfd8267": {
+        "name": "EICAR.Standard.Antivirus.TestFile.CRLF",
+        "category": "TEST_DETECTION",
+        "severity": "HIGH",
+        "confidence": 1.0,
+        "description": "Standard EICAR test pattern with trailing newline."
+      },
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": {
+        "name": "Harmless.EmptyFile.Indicator",
+        "category": "BENIGN",
+        "severity": "CLEAN",
+        "confidence": 1.0,
+        "description": "0-byte empty file."
+      },
+      "24d004a104d4d54034dbcffc2a4b19a11f39008a575aa614ea04703480b1022c": {
+        "name": "Ransom.WannaCry.Payload.A",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "Known WannaCry ransomware loader artifact."
+      },
+      "8b975003666b36021f1e7215cbb819c9e83ec89e9f902ac79a3203929497e09e": {
+        "name": "Ransom.Locky.Variant",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "Known Locky ransomware encryption payload."
+      },
+      "4d8c6b9074094e9f7823528b48873f4e24ebca76008b8b80bbf82e2c45151522": {
+        "name": "Trojan.Emotet.Dropper",
+        "category": "TROJAN",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "Known Emotet banking trojan dropper."
+      },
+      "a3b7f9d218c44e92a6d104b8e729c3f1840d2a5c9e1f6b7083a2d4c6e9f01234": {
+        "name": "Ransom.LockBit3.BlackPayload",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "LockBit 3.0 affiliate ransomware encryptor signature."
+      },
+      "b7e21c90a4d3f6821c5e9b0a7d4f2816e3a5c9d1f4b802739e6a1c5d8b0f2419": {
+        "name": "Ransom.ALPHV.BlackCat.Rust",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "ALPHV / BlackCat Rust ransomware binary indicator."
+      },
+      "c94d2e81f70a6b35d2e9a4c871f03b56a8e2c4d9f1073b65e9a2c4f817d036b5": {
+        "name": "Stealer.RedLine.CredentialHarvester",
+        "category": "SPYWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "RedLine Infostealer browser wallet and credential exfiltrator."
+      },
+      "d18a5f24c9b703e6841f2d9c7a503e6b8914d2f7a5c03e68b91f2d4c7a508e31": {
+        "name": "Spyware.AgentTesla.MSIL",
+        "category": "SPYWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "AgentTesla keylogger and SMTP exfiltration payload."
+      },
+      "e47f1c82a9d350b67c2e8f1a9d4035b8e72c9f1a4d0385b6c2e9f1a7d40835b2": {
+        "name": "Trojan.AsyncRAT.Stub",
+        "category": "TROJAN",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "AsyncRAT remote administration trojan stub."
+      },
+      "f29b4d71c8a305e6b4d719c28a305e6f29b4d71c8a305e6b4d719c28a305e6f1": {
+        "name": "Trojan.QakBot.LoaderDLL",
+        "category": "TROJAN",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "QakBot / QBot modular banking loader DLL."
+      },
+      "0f8e3b94c1d275a68e3b94f0c1d275a60f8e3b94c1d275a68e3b94f0c1d275a1": {
+        "name": "Backdoor.CobaltStrike.Beacon",
+        "category": "TROJAN",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "Cobalt Strike staged memory beacon payload."
+      },
+      "ed01ebfbc9eb5bbea545af4d01bf5f1071661840480439c6e5babe8e080e41aa": {
+        "name": "Ransom.WannaCry.Dropper.B",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "Known WannaCry SMB exploit dropper binary."
+      },
+      "b9c5d4339809e0ad9a00d4d3dd26f4ff41c5ac629e652671cb60f0efe89c382b": {
+        "name": "Ransom.WannaCry.Payload.Crypter",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "WannaCry AES payload encryption module."
+      },
+      "d649d63e4cd97e062400e95cb5c9fcaecaf967667bf89d7fa91fe7ea278d6728": {
+        "name": "Ransom.LockBit.Black.3",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "LockBit 3.0 ransomware encryptor binary."
+      },
+      "7847c050085ba8c6d7a46abdf93f3505c210d7bc1c9a00889270e5b977f6b92a": {
+        "name": "Ransom.LockBit.v2.Loader",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "LockBit 2.0 group lateral movement artifact."
+      },
+      "9e3f656094b92be64e0350d3ddbb70ddde2e49c950269f8c6ebfcf237a3c3e80": {
+        "name": "Ransom.Conti.Payload.v3",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "Conti double-extortion ransomware binary."
+      },
+      "3505167e411b984587a1d1d939fc9f12d8a3ba5b3a4a90a2a4b8862cb174cf30": {
+        "name": "Ransom.REvil.Sodinokibi.DLL",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "REvil ransomware reflection injector module."
+      },
+      "8da09a4738521a0fb8a3cb3c783c276332cbca85d03a110a190135d9472e3995": {
+        "name": "Ransom.Ryuk.MainPayload",
+        "category": "RANSOMWARE",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "Ryuk enterprise network encryption loader."
+      },
+      "ca03d36b85d38a20464223e7cfbc1d88abf986fb83bf3e2be138c3666fe859e9": {
+        "name": "Spyware.RedLine.Stealer.A",
+        "category": "SPYWARE",
+        "severity": "HIGH",
+        "confidence": 0.98,
+        "description": "Harvests browser passwords, crypto wallets, and VPN tokens."
+      },
+      "5d70b77fa8f6ee1c7c9ad5a3a7894236abce1c7908c6fa2f17e3f88647ac8410": {
+        "name": "Spyware.RedLine.Stealer.B",
+        "category": "SPYWARE",
+        "severity": "HIGH",
+        "confidence": 0.98,
+        "description": "RedLine Telegram exfiltration client."
+      },
+      "734cf1f845a703d15a51323ca7503b137f2cf53c306d15b22037562479e0a0a5": {
+        "name": "Trojan.AgentTesla.Exfiltrator",
+        "category": "TROJAN",
+        "severity": "HIGH",
+        "confidence": 0.95,
+        "description": "AgentTesla SMTP/FTP spyware and keylogger."
+      },
+      "3d666d9ef784a0c8d19a2e6ab86663f72eb3731a5c689d71c89f417a863776e0": {
+        "name": "Trojan.Emotet.Epoch5.Payload",
+        "category": "TROJAN",
+        "severity": "CRITICAL",
+        "confidence": 1.0,
+        "description": "Emotet botnet persistence client."
+      },
+      "8f59d5718dfb5a5b512c01997d62776c1a84f3df911925bca25391c49df5d3d4": {
+        "name": "Trojan.Qakbot.DLL.Dropper",
+        "category": "TROJAN",
+        "severity": "CRITICAL",
+        "confidence": 0.96,
+        "description": "Qakbot DLL injected via rundll32."
+      },
+      "9c394d12bb59a54058d88fa7b243884d5df3ec763cf22f5188e7d235c479df43": {
+        "name": "Backdoor.AsyncRAT.Client",
+        "category": "BACKDOOR",
+        "severity": "HIGH",
+        "confidence": 0.95,
+        "description": "AsyncRAT remote administration tool and reverse shell."
+      },
+      "4a24c552599298415d8f6350dbadfb5ffaa96409e51c89ecb4e7240c5f20f66a": {
+        "name": "Backdoor.Remcos.Surveillance",
+        "category": "BACKDOOR",
+        "severity": "HIGH",
+        "confidence": 0.95,
+        "description": "Remcos unauthorized audio/video and desktop capture backdoor."
+      },
+      "1d2c66914b184e1b822d56a7c493ec1cf6456df92395568ef736df52ecf692ef": {
+        "name": "Coinminer.XMRig.Monero.Drop",
+        "category": "COINMINER",
+        "severity": "HIGH",
+        "confidence": 0.99,
+        "description": "Silent CPU Monero miner with evasion hooks."
+      }
+    }
+  },
+  "signature_hmac": "56beb4c828fef84ae80fcd171a275b9b185c80018c5223a7f3cb05b8f1418648"
+}

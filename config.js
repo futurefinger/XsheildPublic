@@ -12,22 +12,22 @@ const XSHIELD_CONFIG = {
     description: "XShield Antivirus helps protect your digital environment with security tools designed to detect threats, scan files, and help safeguard your Windows computer.",
     
     // Release Metadata
-    version: "2.6.46",
-    tag: "v2.6.46",
+    version: "2.6.47",
+    tag: "v2.6.47",
     releaseDate: "December 10, 2026",
     
     // Installer Specifications
     installerName: "XSHEILD_Setup.exe",
     installerSize: "47.8 MB",
-    installerSizeBytes: 50102488,
+    installerSizeBytes: 50111192,
     downloadUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
     portableName: "XSHEILD_v1.0.0_Portable.zip",
     portableSize: "43.1 MB",
     portableUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_v1.0.0_Portable.zip",
     
     // Cryptographic Checksums
-    sha256: "fed199b0038dea8172a110ae6989bcf632642df0d8eb837dfb17b8aa62b17308",
-    portableSha256: "d4fa672cb1d7c24e387bfdd5c7dbe95ecd5c56fb59f4a7277a67973a600c8d10",
+    sha256: "058ebb2e5a8daa3e60f683aa44a1b06c276a49df42a0e695647ce434f16e27d5",
+    portableSha256: "db68da552bf20473c77403c39df0f3b2758c5524eec39b48061fea5194ea5e0f",
     
     // Compatibility & Architecture
     windowsCompatibility: "Windows 11, Windows 10, Windows Server 2022 / 2019 (64-bit)",
