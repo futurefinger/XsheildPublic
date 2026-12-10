@@ -154,8 +154,33 @@
       "registered_at": "10 Dec 2026",
       "last_sync_timestamp": "2026-12-10T07:43:41.242031+00:00",
       "last_sync_ist": "2026-12-10 13:13:41 IST"
+    },
+    "a7e519722d41f0d61e3a04c1": {
+      "device_id": "a7e519722d41f0d61e3a04c1",
+      "hostname": "LAPTOP-7ACRU3O8",
+      "os_platform": "Windows 11 (10.0.26300)",
+      "architecture": "AMD64",
+      "cpu_count": 4,
+      "agent_version": "2.6.47",
+      "plan_tier": "TRIAL",
+      "is_trial": true,
+      "days_remaining": 14,
+      "protection_status": "ARMED_AND_ACTIVE",
+      "ui_health": {
+        "ui_status": "HEALTHY",
+        "webview2_version": "158.0.4370.61",
+        "gpu_mode": "hardware",
+        "last_ui_load_ms": 843.0,
+        "ipc_hang_count": 0,
+        "blank_screen_count": 0,
+        "slow_ipc_calls": [],
+        "recent_issues": []
+      },
+      "registered_at": "10 Dec 2026",
+      "last_sync_timestamp": "2026-12-10T11:36:35.874055+00:00",
+      "last_sync_ist": "2026-12-10 17:06:35 IST"
     }
   },
-  "total_registered_devices": 2,
-  "updated_at": "2026-12-10T07:43:41.242031+00:00"
+  "total_registered_devices": 3,
+  "updated_at": "2026-12-10T11:36:35.874055+00:00"
 }
