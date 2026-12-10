@@ -1,15 +1,15 @@
 {
-    "tag": "v2.6.45",
-    "version": "2.6.45",
-    "release_name": "XSHEILD v2.6.45 \u2014 Bridge Logger Fix & In-App Razorpay Return Status Rectified",
-    "published_at": "2026-12-09T09:35:42Z",
+    "tag": "v2.6.46",
+    "version": "2.6.46",
+    "release_name": "XSHEILD v2.6.46 \u2014 Non-Blocking IPC Warm-Up, USB Voice Dedupe & Threat DB 2026.12.10",
+    "published_at": "2026-12-10T06:52:57Z",
     "installer_file": "XSHEILD_Setup.exe",
-    "installer_sha256": "a7aec857a4d285d3419003112be3ce9d32e8711df0788a99402bf707ee2a89c1",
-    "installer_size": 50084056,
+    "installer_sha256": "fed199b0038dea8172a110ae6989bcf632642df0d8eb837dfb17b8aa62b17308",
+    "installer_size": 50102488,
     "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
     "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    "sha256": "a7aec857a4d285d3419003112be3ce9d32e8711df0788a99402bf707ee2a89c1",
-    "portable_sha256": "2f72f5b613010f8aedf6dc2bf1f60bbb7b75341622d5295d1a560e674427a1e9",
-    "size": 50084056,
-    "setup_sha256": "a7aec857a4d285d3419003112be3ce9d32e8711df0788a99402bf707ee2a89c1"
+    "sha256": "fed199b0038dea8172a110ae6989bcf632642df0d8eb837dfb17b8aa62b17308",
+    "portable_sha256": "d4fa672cb1d7c24e387bfdd5c7dbe95ecd5c56fb59f4a7277a67973a600c8d10",
+    "size": 50102488,
+    "setup_sha256": "fed199b0038dea8172a110ae6989bcf632642df0d8eb837dfb17b8aa62b17308"
 }
