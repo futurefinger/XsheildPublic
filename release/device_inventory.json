@@ -16,7 +16,7 @@
         "ui_status": "HEALTHY",
         "webview2_version": "158.0.4370.61",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": 1268.0,
+        "last_ui_load_ms": 1103.0,
         "ipc_hang_count": 1,
         "blank_screen_count": 0,
         "slow_ipc_calls": [
@@ -70,8 +70,8 @@
         ]
       },
       "registered_at": "10 Dec 2026",
-      "last_sync_timestamp": "2026-12-10T04:38:56.099040+00:00",
-      "last_sync_ist": "2026-12-10 10:08:56 IST"
+      "last_sync_timestamp": "2026-12-10T05:07:19.752728+00:00",
+      "last_sync_ist": "2026-12-10 10:37:19 IST"
     },
     "20afd7f03b9257d724c2985d": {
       "device_id": "20afd7f03b9257d724c2985d",
@@ -157,5 +157,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-10T04:38:56.099040+00:00"
+  "updated_at": "2026-12-10T05:07:19.752728+00:00"
 }
