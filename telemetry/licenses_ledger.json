@@ -15,8 +15,16 @@
       "activated_at": "2026-12-10T07:44:12.606234+00:00",
       "agent_version": "2.6.47",
       "status": "ACTIVE"
+    },
+    "a7e519722d41f0d61e3a04c1": {
+      "key_code": "FFT-FREE-PRO",
+      "plan": "PRO",
+      "hostname": "LAPTOP-7ACRU3O8",
+      "activated_at": "2026-12-10T11:37:07.545908+00:00",
+      "agent_version": "2.6.47",
+      "status": "ACTIVE"
     }
   },
-  "total_active_seats": 2,
-  "updated_at": "2026-12-10T07:44:12.606234+00:00"
+  "total_active_seats": 3,
+  "updated_at": "2026-12-10T11:37:07.545908+00:00"
 }
