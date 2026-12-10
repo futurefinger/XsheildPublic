@@ -4,7 +4,7 @@
   "os_platform": "Windows 11 (10.0.26200)",
   "architecture": "AMD64",
   "cpu_count": 2,
-  "agent_version": "2.6.46",
+  "agent_version": "2.6.47",
   "plan_tier": "TRIAL",
   "is_trial": true,
   "days_remaining": 0,
@@ -13,70 +13,70 @@
     "ui_status": "HEALTHY",
     "webview2_version": "158.0.4370.61",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 5527.0,
-    "ipc_hang_count": 397,
+    "last_ui_load_ms": 931.0,
+    "ipc_hang_count": 434,
     "blank_screen_count": 0,
     "slow_ipc_calls": [
       {
-        "timestamp": "2026-12-09 09:25:20 UTC",
+        "timestamp": "2026-12-10 07:35:45 UTC",
+        "method": "get_wifi_sentry_status",
+        "duration_ms": 2765.0
+      },
+      {
+        "timestamp": "2026-12-10 07:32:03 UTC",
         "method": "get_security_posture_score",
-        "duration_ms": 50265.0
+        "duration_ms": 7187.0
       },
       {
-        "timestamp": "2026-12-09 09:24:56 UTC",
+        "timestamp": "2026-12-10 07:27:37 UTC",
         "method": "get_wifi_sentry_status",
-        "duration_ms": 19344.0
+        "duration_ms": 7578.0
       },
       {
-        "timestamp": "2026-12-09 09:23:01 UTC",
-        "method": "get_wifi_sentry_status",
-        "duration_ms": 16796.0
-      },
-      {
-        "timestamp": "2026-12-09 09:23:01 UTC",
+        "timestamp": "2026-12-10 07:27:29 UTC",
         "method": "get_security_posture_score",
-        "duration_ms": 29844.0
+        "duration_ms": 7140.0
       },
       {
-        "timestamp": "2026-12-09 09:21:26 UTC",
-        "method": "get_wifi_sentry_status",
-        "duration_ms": 47078.0
+        "timestamp": "2026-12-10 07:18:18 UTC",
+        "method": "get_security_posture_score",
+        "duration_ms": 20187.0
       }
     ],
     "recent_issues": [
       {
-        "timestamp": "2026-12-09 09:25:36 UTC",
+        "timestamp": "2026-12-10 07:39:48 UTC",
         "code": "SLOW_IPC",
         "severity": "WARNING",
-        "detail": "get_wifi_sentry_status took 4947ms | {\"view\": \"dashboard\"}"
+        "detail": "get_system_telemetry took 2530ms | {\"view\": \"dashboard\"}"
       },
       {
-        "timestamp": "2026-12-09 09:25:20 UTC",
+        "timestamp": "2026-12-10 07:37:09 UTC",
         "code": "SLOW_IPC",
         "severity": "WARNING",
-        "detail": "get_security_posture_score() blocked for 50265.0ms"
+        "detail": "get_system_telemetry took 3373ms | {\"view\": \"dashboard\"}"
       },
       {
-        "timestamp": "2026-12-09 09:24:56 UTC",
+        "timestamp": "2026-12-10 07:35:45 UTC",
         "code": "SLOW_IPC",
         "severity": "WARNING",
-        "detail": "get_wifi_sentry_status() blocked for 19344.0ms"
+        "detail": "get_wifi_sentry_status() blocked for 2765.0ms"
       },
       {
-        "timestamp": "2026-12-09 09:24:36 UTC",
+        "timestamp": "2026-12-10 07:35:38 UTC",
         "code": "IPC_TIMEOUT",
         "severity": "HIGH",
         "detail": "get_security_posture_score timed out (>5000ms) | {\"view\": \"dashboard\"}"
       },
       {
-        "timestamp": "2026-12-09 09:23:01 UTC",
+        "timestamp": "2026-12-10 07:35:32 UTC",
         "code": "SLOW_IPC",
         "severity": "WARNING",
-        "detail": "get_wifi_sentry_status() blocked for 16796.0ms"
+        "detail": "get_system_telemetry took 4608ms | {\"view\": \"dashboard\"}"
       }
     ]
   },
   "registered_at": "10 Dec 2026",
-  "last_sync_timestamp": "2026-12-10T06:59:17.659069+00:00",
-  "last_sync_ist": "2026-12-10 12:29:17 IST"
+  "last_sync_timestamp": "2026-12-10T07:43:41.242031+00:00",
+  "last_sync_ist": "2026-12-10 13:13:41 IST"
 }
