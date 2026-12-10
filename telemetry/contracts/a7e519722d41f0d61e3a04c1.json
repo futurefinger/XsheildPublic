@@ -1,0 +1,19 @@
+{
+  "machine_name": "LAPTOP-7ACRU3O8",
+  "user_name": "asusu",
+  "device_id": "a7e519722d41f0d61e3a04c1",
+  "os_version": "Windows 10.0.26300 (AMD64)",
+  "cpu_cores": 4,
+  "mac_address": "B91C0BB43130",
+  "eula_hash": "e37caf4494441fc575c562be0a470394b9e9824d3bf5779c3e492327547e0b3b",
+  "digital_signature": "effa8a51562d3357f03d1d74b1ff826f32c18f20cafef9f33bd99cfe85c5bf39",
+  "jurisdiction": "New Delhi, Delhi, India (ACCEPTED)",
+  "arbitration": "New Delhi, India (ACCEPTED)",
+  "liability_cap": "INR 1,000 (ACCEPTED)",
+  "timestamp_utc": "2026-12-10T11:36:52Z",
+  "timestamp_ist": "2026-12-10 17:06:52 IST",
+  "legal_status": "FULLY_BOUND_AND_ENFORCEABLE",
+  "user_email": "asusu@laptop-7acru3o8.local",
+  "organization": "Future Finger Technologies",
+  "agent_version": "2.6.47"
+}
