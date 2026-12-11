@@ -151,9 +151,9 @@
           }
         ]
       },
-      "registered_at": "10 Dec 2026",
-      "last_sync_timestamp": "2026-12-10T07:43:41.242031+00:00",
-      "last_sync_ist": "2026-12-10 13:13:41 IST"
+      "registered_at": "11 Dec 2026",
+      "last_sync_timestamp": "2026-12-11T05:24:46.510175+00:00",
+      "last_sync_ist": "2026-12-11 10:54:46 IST"
     },
     "a7e519722d41f0d61e3a04c1": {
       "device_id": "a7e519722d41f0d61e3a04c1",
@@ -182,5 +182,5 @@
     }
   },
   "total_registered_devices": 3,
-  "updated_at": "2026-12-10T11:36:35.874055+00:00"
+  "updated_at": "2026-12-11T05:24:46.510175+00:00"
 }
