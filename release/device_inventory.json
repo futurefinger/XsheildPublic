@@ -7,71 +7,24 @@
       "os_platform": "Windows 11 (10.0.26300)",
       "architecture": "AMD64",
       "cpu_count": 12,
-      "agent_version": "2.6.47",
+      "agent_version": "3.0.0",
       "plan_tier": "TRIAL",
       "is_trial": true,
-      "days_remaining": 0,
+      "days_remaining": 14,
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
         "ui_status": "HEALTHY",
         "webview2_version": "158.0.4370.61",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": 881.0,
-        "ipc_hang_count": 1,
+        "last_ui_load_ms": 731.0,
+        "ipc_hang_count": 0,
         "blank_screen_count": 0,
-        "slow_ipc_calls": [
-          {
-            "timestamp": "2026-12-09 07:55:54 UTC",
-            "method": "get_wifi_sentry_status",
-            "duration_ms": 4250.0
-          },
-          {
-            "timestamp": "2026-12-09 07:55:50 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 4593.0
-          },
-          {
-            "timestamp": "2026-12-08 07:26:04 UTC",
-            "method": "get_wifi_sentry_status",
-            "duration_ms": 3516.0
-          }
-        ],
-        "recent_issues": [
-          {
-            "timestamp": "2026-12-10 05:18:09 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "get_system_telemetry took 2834ms | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-09 09:31:14 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "analyze_system_cleaner took 2787ms | {\"view\": \"cleaner\"}"
-          },
-          {
-            "timestamp": "2026-12-09 08:24:16 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "get_system_telemetry took 3937ms | {\"view\": \"subscription\"}"
-          },
-          {
-            "timestamp": "2026-12-09 08:21:00 UTC",
-            "code": "IPC_TIMEOUT",
-            "severity": "HIGH",
-            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"subscription\"}"
-          },
-          {
-            "timestamp": "2026-12-09 08:20:37 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "analyze_system_cleaner took 3712ms | {\"view\": \"subscription\"}"
-          }
-        ]
+        "slow_ipc_calls": [],
+        "recent_issues": []
       },
       "registered_at": "11 Dec 2026",
-      "last_sync_timestamp": "2026-12-11T05:34:53.109010+00:00",
-      "last_sync_ist": "2026-12-11 11:04:53 IST"
+      "last_sync_timestamp": "2026-12-11T06:47:51.714985+00:00",
+      "last_sync_ist": "2026-12-11 12:17:51 IST"
     },
     "20afd7f03b9257d724c2985d": {
       "device_id": "20afd7f03b9257d724c2985d",
@@ -182,5 +135,5 @@
     }
   },
   "total_registered_devices": 3,
-  "updated_at": "2026-12-11T05:34:53.109010+00:00"
+  "updated_at": "2026-12-11T06:47:51.714985+00:00"
 }
