@@ -1,15 +1,15 @@
 {
-    "tag": "v2.6.47",
-    "version": "2.6.47",
-    "release_name": "XSHEILD v2.6.47 \u2014 Threat Feed GitHub Sync, Version Guard & Cleaner Test Safety",
-    "published_at": "2026-12-10T07:14:43Z",
-    "installer_file": "XSHEILD_Setup.exe",
-    "installer_sha256": "058ebb2e5a8daa3e60f683aa44a1b06c276a49df42a0e695647ce434f16e27d5",
-    "installer_size": 50111192,
-    "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    "sha256": "058ebb2e5a8daa3e60f683aa44a1b06c276a49df42a0e695647ce434f16e27d5",
-    "portable_sha256": "db68da552bf20473c77403c39df0f3b2758c5524eec39b48061fea5194ea5e0f",
-    "size": 50111192,
-    "setup_sha256": "058ebb2e5a8daa3e60f683aa44a1b06c276a49df42a0e695647ce434f16e27d5"
+    "tag": "v3.0.0",
+    "version": "3.0.0",
+    "release_name": "KAVAXOR v3.0.0 \u2014 Global Rebrand & Sovereign AI Endpoint Security",
+    "published_at": "2026-12-11T06:46:16Z",
+    "installer_file": "KAVAXOR_Setup.exe",
+    "installer_sha256": "c7209f3372ab47be7706827a1374dfdbc32c294c565e04c46d7b7863d27b9fba",
+    "installer_size": 50497752,
+    "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
+    "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
+    "sha256": "c7209f3372ab47be7706827a1374dfdbc32c294c565e04c46d7b7863d27b9fba",
+    "portable_sha256": "f5f5e4f44e104aac30e02b53f7ac9f6126e75c4e9ee0e4ae05f2c7707f0d4134",
+    "size": 50497752,
+    "setup_sha256": "c7209f3372ab47be7706827a1374dfdbc32c294c565e04c46d7b7863d27b9fba"
 }

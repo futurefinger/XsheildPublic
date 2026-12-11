@@ -1,33 +1,33 @@
 /**
- * XShield Antivirus — Official Website Configuration
+ * Kavaxor Antivirus — Official Website Configuration
  * Single Source of Truth for product metadata, downloads, and specifications.
  * Owner: Future Finger Technologies | New Delhi, Delhi, India
  */
 
-const XSHIELD_CONFIG = {
-    productName: "XShield Antivirus",
-    brandName: "XShield",
-    tagline: "Your Digital World. Protected by XShield.",
+const KAVAXOR_CONFIG = {
+    productName: "Kavaxor Antivirus",
+    brandName: "Kavaxor",
+    tagline: "Your Digital World. Protected by Kavaxor.",
     subTagline: "Smart Security. Strong Protection. Complete Confidence.",
-    description: "XShield Antivirus helps protect your digital environment with security tools designed to detect threats, scan files, and help safeguard your Windows computer.",
+    description: "Kavaxor Antivirus helps protect your digital environment with security tools designed to detect threats, scan files, and help safeguard your Windows computer.",
     
     // Release Metadata
-    version: "2.6.47",
-    tag: "v2.6.47",
-    releaseDate: "December 10, 2026",
+    version: "3.0.0",
+    tag: "v3.0.0",
+    releaseDate: "December 11, 2026",
     
     // Installer Specifications
-    installerName: "XSHEILD_Setup.exe",
-    installerSize: "47.8 MB",
-    installerSizeBytes: 50111192,
-    downloadUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    portableName: "XSHEILD_v1.0.0_Portable.zip",
+    installerName: "KAVAXOR_Setup.exe",
+    installerSize: "48.2 MB",
+    installerSizeBytes: 50497752,
+    downloadUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
+    portableName: "KAVAXOR_v1.0.0_Portable.zip",
     portableSize: "43.1 MB",
-    portableUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_v1.0.0_Portable.zip",
+    portableUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_v1.0.0_Portable.zip",
     
     // Cryptographic Checksums
-    sha256: "058ebb2e5a8daa3e60f683aa44a1b06c276a49df42a0e695647ce434f16e27d5",
-    portableSha256: "db68da552bf20473c77403c39df0f3b2758c5524eec39b48061fea5194ea5e0f",
+    sha256: "c7209f3372ab47be7706827a1374dfdbc32c294c565e04c46d7b7863d27b9fba",
+    portableSha256: "f5f5e4f44e104aac30e02b53f7ac9f6126e75c4e9ee0e4ae05f2c7707f0d4134",
     
     // Compatibility & Architecture
     windowsCompatibility: "Windows 11, Windows 10, Windows Server 2022 / 2019 (64-bit)",
@@ -182,5 +182,5 @@ const XSHIELD_CONFIG = {
 
 // Export for module environments if needed
 if (typeof module !== 'undefined' && module.exports) {
-    module.exports = XSHIELD_CONFIG;
+    module.exports = KAVAXOR_CONFIG;
 }
