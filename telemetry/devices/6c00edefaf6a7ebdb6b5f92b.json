@@ -13,13 +13,13 @@
     "ui_status": "HEALTHY",
     "webview2_version": "158.0.4370.61",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 859.0,
+    "last_ui_load_ms": 913.0,
     "ipc_hang_count": 0,
     "blank_screen_count": 0,
     "slow_ipc_calls": [],
     "recent_issues": []
   },
   "registered_at": "11 Dec 2026",
-  "last_sync_timestamp": "2026-12-11T06:50:28.403164+00:00",
-  "last_sync_ist": "2026-12-11 12:20:28 IST"
+  "last_sync_timestamp": "2026-12-11T08:36:53.022687+00:00",
+  "last_sync_ist": "2026-12-11 14:06:53 IST"
 }
