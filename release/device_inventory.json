@@ -60,23 +60,42 @@
       "agent_version": "2.6.47",
       "plan_tier": "TRIAL",
       "is_trial": true,
-      "days_remaining": 14,
+      "days_remaining": 12,
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
         "ui_status": "HEALTHY",
         "webview2_version": "158.0.4370.61",
         "gpu_mode": "hardware",
         "last_ui_load_ms": 843.0,
-        "ipc_hang_count": 0,
+        "ipc_hang_count": 1,
         "blank_screen_count": 0,
-        "slow_ipc_calls": [],
-        "recent_issues": []
+        "slow_ipc_calls": [
+          {
+            "timestamp": "2026-12-10 11:37:02 UTC",
+            "method": "get_security_posture_score",
+            "duration_ms": 26797.0
+          }
+        ],
+        "recent_issues": [
+          {
+            "timestamp": "2026-12-10 11:37:02 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_security_posture_score() blocked for 26797.0ms"
+          },
+          {
+            "timestamp": "2026-12-10 11:36:41 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "get_security_posture_score timed out (>5000ms) | {\"view\": \"dashboard\"}"
+          }
+        ]
       },
-      "registered_at": "10 Dec 2026",
-      "last_sync_timestamp": "2026-12-10T11:36:35.874055+00:00",
-      "last_sync_ist": "2026-12-10 17:06:35 IST"
+      "registered_at": "12 Dec 2026",
+      "last_sync_timestamp": "2026-12-12T16:08:10.322541+00:00",
+      "last_sync_ist": "2026-12-12 21:38:10 IST"
     }
   },
   "total_registered_devices": 3,
-  "updated_at": "2026-12-12T13:27:54.074459+00:00"
+  "updated_at": "2026-12-12T16:08:10.322541+00:00"
 }
