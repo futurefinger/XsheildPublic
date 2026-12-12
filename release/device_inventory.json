@@ -22,9 +22,9 @@
         "slow_ipc_calls": [],
         "recent_issues": []
       },
-      "registered_at": "11 Dec 2026",
-      "last_sync_timestamp": "2026-12-11T08:36:53.022687+00:00",
-      "last_sync_ist": "2026-12-11 14:06:53 IST"
+      "registered_at": "12 Dec 2026",
+      "last_sync_timestamp": "2026-12-12T05:49:23.091921+00:00",
+      "last_sync_ist": "2026-12-12 11:19:23 IST"
     },
     "20afd7f03b9257d724c2985d": {
       "device_id": "20afd7f03b9257d724c2985d",
@@ -78,5 +78,5 @@
     }
   },
   "total_registered_devices": 3,
-  "updated_at": "2026-12-11T11:49:51.904768+00:00"
+  "updated_at": "2026-12-12T05:49:23.091921+00:00"
 }
