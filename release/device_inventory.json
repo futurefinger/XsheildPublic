@@ -32,81 +32,37 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "2.6.47",
+      "agent_version": "3.0.0",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
-        "ui_status": "GPU_FALLBACK_ACTIVE",
+        "ui_status": "HEALTHY",
         "webview2_version": "159.0.4402.55",
-        "gpu_mode": "software-fallback",
-        "last_ui_load_ms": 931.0,
-        "ipc_hang_count": 434,
-        "blank_screen_count": 2,
-        "slow_ipc_calls": [
-          {
-            "timestamp": "2026-12-10 07:35:45 UTC",
-            "method": "get_wifi_sentry_status",
-            "duration_ms": 2765.0
-          },
-          {
-            "timestamp": "2026-12-10 07:32:03 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 7187.0
-          },
-          {
-            "timestamp": "2026-12-10 07:27:37 UTC",
-            "method": "get_wifi_sentry_status",
-            "duration_ms": 7578.0
-          },
-          {
-            "timestamp": "2026-12-10 07:27:29 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 7140.0
-          },
-          {
-            "timestamp": "2026-12-10 07:18:18 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 20187.0
-          }
-        ],
+        "gpu_mode": "hardware",
+        "last_ui_load_ms": 387662.0,
+        "ipc_hang_count": 0,
+        "blank_screen_count": 0,
+        "slow_ipc_calls": [],
         "recent_issues": [
           {
-            "timestamp": "2026-12-13 11:30:37 UTC",
-            "code": "WEBVIEW2_BLANK_SCREEN",
-            "severity": "CRITICAL",
-            "detail": "WebView2 failed to confirm DOM paint within 14s (suspected GPU/renderer blank window)"
-          },
-          {
-            "timestamp": "2026-12-13 11:30:23 UTC",
-            "code": "WEBVIEW2_BLANK_SCREEN",
-            "severity": "CRITICAL",
-            "detail": "evaluate_js failed on double-click restore: Main window failed to start"
-          },
-          {
-            "timestamp": "2026-12-10 07:39:48 UTC",
+            "timestamp": "2026-12-13 06:14:04 UTC",
             "code": "SLOW_IPC",
             "severity": "WARNING",
-            "detail": "get_system_telemetry took 2530ms | {\"view\": \"dashboard\"}"
+            "detail": "check_active_usb_devices took 32116ms | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-10 07:37:09 UTC",
+            "timestamp": "2026-12-13 06:02:29 UTC",
             "code": "SLOW_IPC",
             "severity": "WARNING",
-            "detail": "get_system_telemetry took 3373ms | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-10 07:35:45 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "get_wifi_sentry_status() blocked for 2765.0ms"
+            "detail": "get_licensing_status took 4820ms | {\"view\": \"dashboard\"}"
           }
         ]
       },
       "registered_at": "14 Dec 2026",
-      "last_sync_timestamp": "2026-12-14T05:46:55.431760+00:00",
-      "last_sync_ist": "2026-12-14 11:16:55 IST"
+      "last_sync_timestamp": "2026-12-14T06:23:59.358201+00:00",
+      "last_sync_ist": "2026-12-14 11:53:59 IST"
     },
     "a7e519722d41f0d61e3a04c1": {
       "device_id": "a7e519722d41f0d61e3a04c1",
@@ -154,5 +110,5 @@
     }
   },
   "total_registered_devices": 3,
-  "updated_at": "2026-12-14T05:51:00.809603+00:00"
+  "updated_at": "2026-12-14T06:23:59.358201+00:00"
 }
