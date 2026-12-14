@@ -10,7 +10,7 @@
       "agent_version": "3.0.0",
       "plan_tier": "TRIAL",
       "is_trial": true,
-      "days_remaining": 14,
+      "days_remaining": 12,
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
         "ui_status": "HEALTHY",
@@ -22,9 +22,9 @@
         "slow_ipc_calls": [],
         "recent_issues": []
       },
-      "registered_at": "12 Dec 2026",
-      "last_sync_timestamp": "2026-12-12T05:49:23.091921+00:00",
-      "last_sync_ist": "2026-12-12 11:19:23 IST"
+      "registered_at": "14 Dec 2026",
+      "last_sync_timestamp": "2026-12-14T05:51:00.809603+00:00",
+      "last_sync_ist": "2026-12-14 11:21:00 IST"
     },
     "20afd7f03b9257d724c2985d": {
       "device_id": "20afd7f03b9257d724c2985d",
@@ -154,5 +154,5 @@
     }
   },
   "total_registered_devices": 3,
-  "updated_at": "2026-12-14T05:46:55.431760+00:00"
+  "updated_at": "2026-12-14T05:51:00.809603+00:00"
 }
