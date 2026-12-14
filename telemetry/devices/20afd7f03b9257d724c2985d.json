@@ -11,15 +11,28 @@
   "protection_status": "ARMED_AND_ACTIVE",
   "ui_health": {
     "ui_status": "HEALTHY",
-    "webview2_version": "158.0.4370.61",
+    "webview2_version": "159.0.4402.55",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": null,
+    "last_ui_load_ms": 387662.0,
     "ipc_hang_count": 0,
     "blank_screen_count": 0,
     "slow_ipc_calls": [],
-    "recent_issues": []
+    "recent_issues": [
+      {
+        "timestamp": "2026-12-13 06:14:04 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "check_active_usb_devices took 32116ms | {\"view\": \"dashboard\"}"
+      },
+      {
+        "timestamp": "2026-12-13 06:02:29 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_licensing_status took 4820ms | {\"view\": \"dashboard\"}"
+      }
+    ]
   },
-  "registered_at": "13 Dec 2026",
-  "last_sync_timestamp": "2026-12-13T06:01:54.665472+00:00",
-  "last_sync_ist": "2026-12-13 11:31:54 IST"
+  "registered_at": "14 Dec 2026",
+  "last_sync_timestamp": "2026-12-14T05:46:06.273518+00:00",
+  "last_sync_ist": "2026-12-14 11:16:06 IST"
 }
