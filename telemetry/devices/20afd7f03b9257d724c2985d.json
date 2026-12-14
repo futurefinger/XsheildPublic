@@ -13,7 +13,7 @@
     "ui_status": "GPU_FALLBACK_ACTIVE",
     "webview2_version": "159.0.4402.55",
     "gpu_mode": "software-fallback",
-    "last_ui_load_ms": 931.0,
+    "last_ui_load_ms": 124904.0,
     "ipc_hang_count": 434,
     "blank_screen_count": 2,
     "slow_ipc_calls": [
@@ -45,6 +45,12 @@
     ],
     "recent_issues": [
       {
+        "timestamp": "2026-12-14 07:08:17 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_licensing_status took 5535ms | {\"view\": \"dashboard\"}"
+      },
+      {
         "timestamp": "2026-12-13 11:30:37 UTC",
         "code": "WEBVIEW2_BLANK_SCREEN",
         "severity": "CRITICAL",
@@ -67,16 +73,10 @@
         "code": "SLOW_IPC",
         "severity": "WARNING",
         "detail": "get_system_telemetry took 3373ms | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-10 07:35:45 UTC",
-        "code": "SLOW_IPC",
-        "severity": "WARNING",
-        "detail": "get_wifi_sentry_status() blocked for 2765.0ms"
       }
     ]
   },
   "registered_at": "14 Dec 2026",
-  "last_sync_timestamp": "2026-12-14T07:06:13.994928+00:00",
-  "last_sync_ist": "2026-12-14 12:36:13 IST"
+  "last_sync_timestamp": "2026-12-14T07:23:24.693997+00:00",
+  "last_sync_ist": "2026-12-14 12:53:24 IST"
 }
