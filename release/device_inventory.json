@@ -32,81 +32,81 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "3.0.0",
+      "agent_version": "2.6.47",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
-        "ui_status": "HEALTHY",
+        "ui_status": "GPU_FALLBACK_ACTIVE",
         "webview2_version": "159.0.4402.55",
-        "gpu_mode": "hardware",
-        "last_ui_load_ms": 3262.0,
-        "ipc_hang_count": 285,
-        "blank_screen_count": 0,
+        "gpu_mode": "software-fallback",
+        "last_ui_load_ms": 33073.0,
+        "ipc_hang_count": 438,
+        "blank_screen_count": 2,
         "slow_ipc_calls": [
           {
-            "timestamp": "2026-12-14 11:06:13 UTC",
+            "timestamp": "2026-12-10 07:35:45 UTC",
             "method": "get_wifi_sentry_status",
-            "duration_ms": 3640.0
+            "duration_ms": 2765.0
           },
           {
-            "timestamp": "2026-12-14 10:59:07 UTC",
-            "method": "get_wifi_sentry_status",
-            "duration_ms": 4062.0
-          },
-          {
-            "timestamp": "2026-12-14 10:56:05 UTC",
-            "method": "get_wifi_sentry_status",
-            "duration_ms": 2843.0
-          },
-          {
-            "timestamp": "2026-12-14 10:52:36 UTC",
+            "timestamp": "2026-12-10 07:32:03 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 2938.0
+            "duration_ms": 7187.0
           },
           {
-            "timestamp": "2026-12-14 10:51:22 UTC",
+            "timestamp": "2026-12-10 07:27:37 UTC",
             "method": "get_wifi_sentry_status",
-            "duration_ms": 6844.0
+            "duration_ms": 7578.0
+          },
+          {
+            "timestamp": "2026-12-10 07:27:29 UTC",
+            "method": "get_security_posture_score",
+            "duration_ms": 7140.0
+          },
+          {
+            "timestamp": "2026-12-10 07:18:18 UTC",
+            "method": "get_security_posture_score",
+            "duration_ms": 20187.0
           }
         ],
         "recent_issues": [
           {
-            "timestamp": "2026-12-14 11:12:12 UTC",
+            "timestamp": "2026-12-14 07:26:12 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
-            "detail": "get_wifi_sentry_status timed out (>5000ms) | {\"view\": \"dashboard\"}"
+            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-14 11:11:35 UTC",
+            "timestamp": "2026-12-14 07:25:51 UTC",
             "code": "UI_HANG",
             "severity": "HIGH",
-            "detail": "Main UI thread stalled for 8000ms in view 'dashboard' | {\"view\": \"dashboard\"}"
+            "detail": "Main UI thread stalled for 3644ms in view 'dashboard' | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-14 11:10:47 UTC",
-            "code": "UI_HANG",
-            "severity": "HIGH",
-            "detail": "Main UI thread stalled for 3651ms in view 'dashboard' | {\"view\": \"dashboard\"}"
+            "timestamp": "2026-12-14 07:25:46 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_system_telemetry took 4145ms | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-14 11:08:42 UTC",
-            "code": "UI_HANG",
-            "severity": "HIGH",
-            "detail": "Main UI thread stalled for 3804ms in view 'dashboard' | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-14 11:08:16 UTC",
+            "timestamp": "2026-12-14 07:25:11 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
-            "detail": "get_clipboard_shield_status timed out (>5000ms) | {\"view\": \"dashboard\"}"
+            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
+          },
+          {
+            "timestamp": "2026-12-14 07:24:03 UTC",
+            "code": "UI_HANG",
+            "severity": "HIGH",
+            "detail": "Main UI thread stalled for 4397ms in view 'dashboard' | {\"view\": \"dashboard\"}"
           }
         ]
       },
       "registered_at": "14 Dec 2026",
-      "last_sync_timestamp": "2026-12-14T11:20:34.972674+00:00",
-      "last_sync_ist": "2026-12-14 16:50:34 IST"
+      "last_sync_timestamp": "2026-12-14T11:41:50.282638+00:00",
+      "last_sync_ist": "2026-12-14 17:11:50 IST"
     },
     "a7e519722d41f0d61e3a04c1": {
       "device_id": "a7e519722d41f0d61e3a04c1",
@@ -154,5 +154,5 @@
     }
   },
   "total_registered_devices": 3,
-  "updated_at": "2026-12-14T11:20:34.972674+00:00"
+  "updated_at": "2026-12-14T11:41:50.282638+00:00"
 }
