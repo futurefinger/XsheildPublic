@@ -10,21 +10,21 @@
       "agent_version": "3.0.0",
       "plan_tier": "TRIAL",
       "is_trial": true,
-      "days_remaining": 12,
+      "days_remaining": 11,
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
         "ui_status": "HEALTHY",
         "webview2_version": "158.0.4370.61",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": 913.0,
+        "last_ui_load_ms": 766.0,
         "ipc_hang_count": 0,
         "blank_screen_count": 0,
         "slow_ipc_calls": [],
         "recent_issues": []
       },
-      "registered_at": "14 Dec 2026",
-      "last_sync_timestamp": "2026-12-14T05:51:00.809603+00:00",
-      "last_sync_ist": "2026-12-14 11:21:00 IST"
+      "registered_at": "15 Dec 2026",
+      "last_sync_timestamp": "2026-12-15T05:51:45.443262+00:00",
+      "last_sync_ist": "2026-12-15 11:21:45 IST"
     },
     "20afd7f03b9257d724c2985d": {
       "device_id": "20afd7f03b9257d724c2985d",
@@ -154,5 +154,5 @@
     }
   },
   "total_registered_devices": 3,
-  "updated_at": "2026-12-15T05:22:49.125509+00:00"
+  "updated_at": "2026-12-15T05:51:45.443262+00:00"
 }
