@@ -7,7 +7,7 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "2.6.47",
+      "agent_version": "3.0.0",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
@@ -16,74 +16,74 @@
         "ui_status": "GPU_FALLBACK_ACTIVE",
         "webview2_version": "159.0.4402.55",
         "gpu_mode": "software-fallback",
-        "last_ui_load_ms": 33073.0,
-        "ipc_hang_count": 438,
-        "blank_screen_count": 4,
+        "last_ui_load_ms": 3262.0,
+        "ipc_hang_count": 285,
+        "blank_screen_count": 2,
         "slow_ipc_calls": [
           {
-            "timestamp": "2026-12-10 07:35:45 UTC",
+            "timestamp": "2026-12-14 11:06:13 UTC",
             "method": "get_wifi_sentry_status",
-            "duration_ms": 2765.0
+            "duration_ms": 3640.0
           },
           {
-            "timestamp": "2026-12-10 07:32:03 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 7187.0
-          },
-          {
-            "timestamp": "2026-12-10 07:27:37 UTC",
+            "timestamp": "2026-12-14 10:59:07 UTC",
             "method": "get_wifi_sentry_status",
-            "duration_ms": 7578.0
+            "duration_ms": 4062.0
           },
           {
-            "timestamp": "2026-12-10 07:27:29 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 7140.0
+            "timestamp": "2026-12-14 10:56:05 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 2843.0
           },
           {
-            "timestamp": "2026-12-10 07:18:18 UTC",
+            "timestamp": "2026-12-14 10:52:36 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 20187.0
+            "duration_ms": 2938.0
+          },
+          {
+            "timestamp": "2026-12-14 10:51:22 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 6844.0
           }
         ],
         "recent_issues": [
           {
-            "timestamp": "2026-12-15 08:12:11 UTC",
+            "timestamp": "2026-12-16 05:24:33 UTC",
             "code": "WEBVIEW2_BLANK_SCREEN",
             "severity": "CRITICAL",
             "detail": "WebView2 failed to confirm DOM paint within 14s (suspected GPU/renderer blank window)"
           },
           {
-            "timestamp": "2026-12-15 08:11:58 UTC",
+            "timestamp": "2026-12-16 05:24:19 UTC",
             "code": "WEBVIEW2_BLANK_SCREEN",
             "severity": "CRITICAL",
             "detail": "evaluate_js failed on double-click restore: Main window failed to start"
           },
           {
-            "timestamp": "2026-12-14 07:26:12 UTC",
+            "timestamp": "2026-12-14 11:12:12 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
-            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
+            "detail": "get_wifi_sentry_status timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-14 07:25:51 UTC",
+            "timestamp": "2026-12-14 11:11:35 UTC",
             "code": "UI_HANG",
             "severity": "HIGH",
-            "detail": "Main UI thread stalled for 3644ms in view 'dashboard' | {\"view\": \"dashboard\"}"
+            "detail": "Main UI thread stalled for 8000ms in view 'dashboard' | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-14 07:25:46 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "get_system_telemetry took 4145ms | {\"view\": \"dashboard\"}"
+            "timestamp": "2026-12-14 11:10:47 UTC",
+            "code": "UI_HANG",
+            "severity": "HIGH",
+            "detail": "Main UI thread stalled for 3651ms in view 'dashboard' | {\"view\": \"dashboard\"}"
           }
         ]
       },
       "registered_at": "16 Dec 2026",
-      "last_sync_timestamp": "2026-12-16T05:25:41.421423+00:00",
-      "last_sync_ist": "2026-12-16 10:55:41 IST"
+      "last_sync_timestamp": "2026-12-16T05:25:44.357875+00:00",
+      "last_sync_ist": "2026-12-16 10:55:44 IST"
     }
   },
   "total_registered_devices": 1,
-  "updated_at": "2026-12-16T05:25:41.421423+00:00"
+  "updated_at": "2026-12-16T05:25:44.357875+00:00"
 }
