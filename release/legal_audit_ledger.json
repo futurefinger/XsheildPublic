@@ -27,14 +27,14 @@
       "device_id": "20afd7f03b9257d724c2985d",
       "os_version": "Windows 10.0.26200 (AMD64)",
       "cpu_cores": 2,
-      "mac_address": "BE67688F6327",
+      "mac_address": "DA062FBEBB16",
       "eula_hash": "e37caf4494441fc575c562be0a470394b9e9824d3bf5779c3e492327547e0b3b",
-      "digital_signature": "c2a5eeec8d67a7fe0bca9da7500fd2215871456b8b6a46e6d4af88589ba861ee",
+      "digital_signature": "5469c0fa419a07e6c80242c775e1e590d96a8a6e541cdbfb3e4b3327045b2864",
       "jurisdiction": "New Delhi, Delhi, India (ACCEPTED)",
       "arbitration": "New Delhi, India (ACCEPTED)",
       "liability_cap": "INR 1,000 (ACCEPTED)",
-      "timestamp_utc": "2026-12-16T01:07:15Z",
-      "timestamp_ist": "2026-12-16 06:37:15 IST",
+      "timestamp_utc": "2026-12-16T05:23:28Z",
+      "timestamp_ist": "2026-12-16 10:53:28 IST",
       "legal_status": "FULLY_BOUND_AND_ENFORCEABLE",
       "user_email": "hp@future-figner-t.local",
       "organization": "Future Finger Technologies",
@@ -97,5 +97,5 @@
     }
   ],
   "total_enforceable_contracts": 4,
-  "last_audit_sync": "2026-12-16T01:07:15.628561+00:00"
+  "last_audit_sync": "2026-12-16T05:23:28.728931+00:00"
 }
