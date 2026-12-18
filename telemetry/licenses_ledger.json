@@ -12,7 +12,7 @@
       "key_code": "FFT-FREE-PRO",
       "plan": "PRO",
       "hostname": "FUTURE-FIGNER-T",
-      "activated_at": "2026-12-17T05:51:11.108701+00:00",
+      "activated_at": "2026-12-18T05:55:56.414378+00:00",
       "agent_version": "3.0.0",
       "status": "ACTIVE"
     },
@@ -26,5 +26,5 @@
     }
   },
   "total_active_seats": 3,
-  "updated_at": "2026-12-18T05:23:49.406107+00:00"
+  "updated_at": "2026-12-18T05:55:56.414378+00:00"
 }
