@@ -7,7 +7,7 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "3.0.0",
+      "agent_version": "2.6.47",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
@@ -16,72 +16,72 @@
         "ui_status": "GPU_FALLBACK_ACTIVE",
         "webview2_version": "159.0.4402.72",
         "gpu_mode": "software-fallback",
-        "last_ui_load_ms": 5797.0,
-        "ipc_hang_count": 478,
-        "blank_screen_count": 2,
+        "last_ui_load_ms": 1960.0,
+        "ipc_hang_count": 531,
+        "blank_screen_count": 6,
         "slow_ipc_calls": [
           {
-            "timestamp": "2026-12-16 10:33:31 UTC",
+            "timestamp": "2026-12-16 06:30:37 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 2500.0
+            "duration_ms": 14172.0
           },
           {
-            "timestamp": "2026-12-16 10:22:41 UTC",
+            "timestamp": "2026-12-16 06:25:14 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 3422.0
+            "duration_ms": 46531.0
           },
           {
-            "timestamp": "2026-12-16 09:54:22 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 2547.0
-          },
-          {
-            "timestamp": "2026-12-16 09:51:33 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 5344.0
-          },
-          {
-            "timestamp": "2026-12-16 09:40:38 UTC",
+            "timestamp": "2026-12-16 06:23:00 UTC",
             "method": "get_wifi_sentry_status",
-            "duration_ms": 3000.0
+            "duration_ms": 5891.0
+          },
+          {
+            "timestamp": "2026-12-16 06:18:02 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 2984.0
+          },
+          {
+            "timestamp": "2026-12-16 06:15:14 UTC",
+            "method": "get_security_posture_score",
+            "duration_ms": 10218.0
           }
         ],
         "recent_issues": [
           {
-            "timestamp": "2026-12-16 10:54:24 UTC",
+            "timestamp": "2026-12-16 06:31:40 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
             "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-16 10:53:24 UTC",
+            "timestamp": "2026-12-16 06:31:04 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
             "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-16 10:52:24 UTC",
+            "timestamp": "2026-12-16 06:30:59 UTC",
+            "code": "UI_HANG",
+            "severity": "HIGH",
+            "detail": "Main UI thread stalled for 4304ms in view 'dashboard' | {\"view\": \"dashboard\"}"
+          },
+          {
+            "timestamp": "2026-12-16 06:30:47 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
             "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-16 10:51:24 UTC",
-            "code": "IPC_TIMEOUT",
+            "timestamp": "2026-12-16 06:30:47 UTC",
+            "code": "UI_HANG",
             "severity": "HIGH",
-            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-16 10:50:24 UTC",
-            "code": "IPC_TIMEOUT",
-            "severity": "HIGH",
-            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
+            "detail": "Main UI thread stalled for 4078ms in view 'dashboard' | {\"view\": \"dashboard\"}"
           }
         ]
       },
       "registered_at": "21 Dec 2026",
-      "last_sync_timestamp": "2026-12-21T14:33:42.578938+00:00",
-      "last_sync_ist": "2026-12-21 20:03:42 IST"
+      "last_sync_timestamp": "2026-12-21T15:54:57.046498+00:00",
+      "last_sync_ist": "2026-12-21 21:24:57 IST"
     },
     "6c00edefaf6a7ebdb6b5f92b": {
       "device_id": "6c00edefaf6a7ebdb6b5f92b",
@@ -110,5 +110,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-21T14:33:42.578938+00:00"
+  "updated_at": "2026-12-21T15:54:57.046498+00:00"
 }
