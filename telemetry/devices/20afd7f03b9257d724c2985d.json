@@ -11,7 +11,7 @@
   "protection_status": "ARMED_AND_ACTIVE",
   "ui_health": {
     "ui_status": "GPU_FALLBACK_ACTIVE",
-    "webview2_version": "159.0.4402.55",
+    "webview2_version": "159.0.4402.72",
     "gpu_mode": "software-fallback",
     "last_ui_load_ms": 5797.0,
     "ipc_hang_count": 478,
@@ -76,7 +76,7 @@
       }
     ]
   },
-  "registered_at": "20 Dec 2026",
-  "last_sync_timestamp": "2026-12-20T05:18:32.403583+00:00",
-  "last_sync_ist": "2026-12-20 10:48:32 IST"
+  "registered_at": "21 Dec 2026",
+  "last_sync_timestamp": "2026-12-21T04:58:24.218358+00:00",
+  "last_sync_ist": "2026-12-21 10:28:24 IST"
 }
