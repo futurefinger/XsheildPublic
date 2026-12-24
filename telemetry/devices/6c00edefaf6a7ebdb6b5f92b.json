@@ -11,15 +11,15 @@
   "protection_status": "ARMED_AND_ACTIVE",
   "ui_health": {
     "ui_status": "HEALTHY",
-    "webview2_version": "159.0.4402.72",
+    "webview2_version": "159.0.4402.78",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 698.0,
+    "last_ui_load_ms": 704.0,
     "ipc_hang_count": 0,
     "blank_screen_count": 0,
     "slow_ipc_calls": [],
     "recent_issues": []
   },
-  "registered_at": "23 Dec 2026",
-  "last_sync_timestamp": "2026-12-23T07:03:17.373079+00:00",
-  "last_sync_ist": "2026-12-23 12:33:17 IST"
+  "registered_at": "24 Dec 2026",
+  "last_sync_timestamp": "2026-12-24T05:10:02.938623+00:00",
+  "last_sync_ist": "2026-12-24 10:40:02 IST"
 }
