@@ -14,7 +14,7 @@
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
         "ui_status": "GPU_FALLBACK_ACTIVE",
-        "webview2_version": "159.0.4402.72",
+        "webview2_version": "159.0.4402.78",
         "gpu_mode": "software-fallback",
         "last_ui_load_ms": 5797.0,
         "ipc_hang_count": 478,
@@ -79,9 +79,9 @@
           }
         ]
       },
-      "registered_at": "22 Dec 2026",
-      "last_sync_timestamp": "2026-12-22T07:11:41.415192+00:00",
-      "last_sync_ist": "2026-12-22 12:41:41 IST"
+      "registered_at": "24 Dec 2026",
+      "last_sync_timestamp": "2026-12-24T05:20:53.166073+00:00",
+      "last_sync_ist": "2026-12-24 10:50:53 IST"
     },
     "6c00edefaf6a7ebdb6b5f92b": {
       "device_id": "6c00edefaf6a7ebdb6b5f92b",
@@ -110,5 +110,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-24T05:10:02.938623+00:00"
+  "updated_at": "2026-12-24T05:20:53.166073+00:00"
 }
