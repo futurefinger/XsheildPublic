@@ -18,7 +18,7 @@
         "gpu_mode": "software-fallback",
         "last_ui_load_ms": 5797.0,
         "ipc_hang_count": 478,
-        "blank_screen_count": 4,
+        "blank_screen_count": 6,
         "slow_ipc_calls": [
           {
             "timestamp": "2026-12-16 10:33:31 UTC",
@@ -48,6 +48,18 @@
         ],
         "recent_issues": [
           {
+            "timestamp": "2026-12-26 05:43:55 UTC",
+            "code": "WEBVIEW2_BLANK_SCREEN",
+            "severity": "CRITICAL",
+            "detail": "WebView2 failed to confirm DOM paint within 14s (suspected GPU/renderer blank window)"
+          },
+          {
+            "timestamp": "2026-12-26 05:43:40 UTC",
+            "code": "WEBVIEW2_BLANK_SCREEN",
+            "severity": "CRITICAL",
+            "detail": "evaluate_js failed on double-click restore: Main window failed to start"
+          },
+          {
             "timestamp": "2026-12-22 04:22:11 UTC",
             "code": "WEBVIEW2_BLANK_SCREEN",
             "severity": "CRITICAL",
@@ -64,24 +76,12 @@
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
             "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-16 10:53:24 UTC",
-            "code": "IPC_TIMEOUT",
-            "severity": "HIGH",
-            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-16 10:52:24 UTC",
-            "code": "IPC_TIMEOUT",
-            "severity": "HIGH",
-            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           }
         ]
       },
       "registered_at": "26 Dec 2026",
-      "last_sync_timestamp": "2026-12-26T05:42:45.570242+00:00",
-      "last_sync_ist": "2026-12-26 11:12:45 IST"
+      "last_sync_timestamp": "2026-12-26T05:45:16.083896+00:00",
+      "last_sync_ist": "2026-12-26 11:15:16 IST"
     },
     "6c00edefaf6a7ebdb6b5f92b": {
       "device_id": "6c00edefaf6a7ebdb6b5f92b",
@@ -110,5 +110,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-26T05:42:45.570242+00:00"
+  "updated_at": "2026-12-26T05:45:16.083896+00:00"
 }
