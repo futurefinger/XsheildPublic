@@ -7,81 +7,81 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "3.0.0",
+      "agent_version": "3.0.1",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
       "protection_status": "ARMED_AND_ACTIVE",
       "ui_health": {
-        "ui_status": "GPU_FALLBACK_ACTIVE",
+        "ui_status": "HEALTHY",
         "webview2_version": "159.0.4402.78",
-        "gpu_mode": "software-fallback",
-        "last_ui_load_ms": 5797.0,
-        "ipc_hang_count": 478,
-        "blank_screen_count": 6,
+        "gpu_mode": "hardware",
+        "last_ui_load_ms": 20054.0,
+        "ipc_hang_count": 708,
+        "blank_screen_count": 7,
         "slow_ipc_calls": [
           {
-            "timestamp": "2026-12-16 10:33:31 UTC",
+            "timestamp": "2026-12-27 04:13:54 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 2500.0
+            "duration_ms": 2578.0
           },
           {
-            "timestamp": "2026-12-16 10:22:41 UTC",
+            "timestamp": "2026-12-27 03:44:36 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 3422.0
+            "duration_ms": 4296.0
           },
           {
-            "timestamp": "2026-12-16 09:54:22 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 2547.0
-          },
-          {
-            "timestamp": "2026-12-16 09:51:33 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 5344.0
-          },
-          {
-            "timestamp": "2026-12-16 09:40:38 UTC",
+            "timestamp": "2026-12-27 03:21:40 UTC",
             "method": "get_wifi_sentry_status",
-            "duration_ms": 3000.0
+            "duration_ms": 4141.0
+          },
+          {
+            "timestamp": "2026-12-27 03:09:33 UTC",
+            "method": "get_security_posture_score",
+            "duration_ms": 5734.0
+          },
+          {
+            "timestamp": "2026-12-27 03:00:28 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 4922.0
           }
         ],
         "recent_issues": [
           {
-            "timestamp": "2026-12-26 05:43:55 UTC",
-            "code": "WEBVIEW2_BLANK_SCREEN",
-            "severity": "CRITICAL",
-            "detail": "WebView2 failed to confirm DOM paint within 14s (suspected GPU/renderer blank window)"
+            "timestamp": "2026-12-27 04:17:22 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-26 05:43:40 UTC",
-            "code": "WEBVIEW2_BLANK_SCREEN",
-            "severity": "CRITICAL",
-            "detail": "evaluate_js failed on double-click restore: Main window failed to start"
+            "timestamp": "2026-12-27 04:17:13 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-22 04:22:11 UTC",
-            "code": "WEBVIEW2_BLANK_SCREEN",
-            "severity": "CRITICAL",
-            "detail": "WebView2 failed to confirm DOM paint within 14s (suspected GPU/renderer blank window)"
+            "timestamp": "2026-12-27 04:17:13 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-22 04:21:57 UTC",
-            "code": "WEBVIEW2_BLANK_SCREEN",
-            "severity": "CRITICAL",
-            "detail": "evaluate_js failed on double-click restore: Main window failed to start"
+            "timestamp": "2026-12-27 04:17:05 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2026-12-16 10:54:24 UTC",
+            "timestamp": "2026-12-27 04:16:33 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
             "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
           }
         ]
       },
-      "registered_at": "26 Dec 2026",
-      "last_sync_timestamp": "2026-12-26T22:53:06.548007+00:00",
-      "last_sync_ist": "2026-12-27 04:23:06 IST"
+      "registered_at": "27 Dec 2026",
+      "last_sync_timestamp": "2026-12-27T07:06:42.304563+00:00",
+      "last_sync_ist": "2026-12-27 12:36:42 IST"
     },
     "6c00edefaf6a7ebdb6b5f92b": {
       "device_id": "6c00edefaf6a7ebdb6b5f92b",
@@ -110,5 +110,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-26T22:53:06.548007+00:00"
+  "updated_at": "2026-12-27T07:06:42.304563+00:00"
 }
