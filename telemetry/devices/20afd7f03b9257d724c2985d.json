@@ -13,10 +13,15 @@
     "ui_status": "HEALTHY",
     "webview2_version": "159.0.4402.78",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 1994.0,
-    "ipc_hang_count": 708,
+    "last_ui_load_ms": 2145.0,
+    "ipc_hang_count": 709,
     "blank_screen_count": 7,
     "slow_ipc_calls": [
+      {
+        "timestamp": "2026-12-28 13:32:03 UTC",
+        "method": "get_wifi_sentry_status",
+        "duration_ms": 3484.0
+      },
       {
         "timestamp": "2026-12-27 04:13:54 UTC",
         "method": "get_security_posture_score",
@@ -36,14 +41,27 @@
         "timestamp": "2026-12-27 03:09:33 UTC",
         "method": "get_security_posture_score",
         "duration_ms": 5734.0
-      },
-      {
-        "timestamp": "2026-12-27 03:00:28 UTC",
-        "method": "get_wifi_sentry_status",
-        "duration_ms": 4922.0
       }
     ],
     "recent_issues": [
+      {
+        "timestamp": "2026-12-28 13:32:07 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_clipboard_shield_status took 2593ms | {\"view\": \"dashboard\"}"
+      },
+      {
+        "timestamp": "2026-12-28 13:32:03 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_wifi_sentry_status() blocked for 3484.0ms"
+      },
+      {
+        "timestamp": "2026-12-28 13:31:58 UTC",
+        "code": "IPC_TIMEOUT",
+        "severity": "HIGH",
+        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
+      },
       {
         "timestamp": "2026-12-27 04:17:22 UTC",
         "code": "IPC_TIMEOUT",
@@ -55,28 +73,10 @@
         "code": "IPC_TIMEOUT",
         "severity": "HIGH",
         "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-27 04:17:13 UTC",
-        "code": "IPC_TIMEOUT",
-        "severity": "HIGH",
-        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-27 04:17:05 UTC",
-        "code": "IPC_TIMEOUT",
-        "severity": "HIGH",
-        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-27 04:16:33 UTC",
-        "code": "IPC_TIMEOUT",
-        "severity": "HIGH",
-        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
       }
     ]
   },
   "registered_at": "28 Dec 2026",
-  "last_sync_timestamp": "2026-12-28T13:31:22.902366+00:00",
-  "last_sync_ist": "2026-12-28 19:01:22 IST"
+  "last_sync_timestamp": "2026-12-28T13:34:45.272999+00:00",
+  "last_sync_ist": "2026-12-28 19:04:45 IST"
 }
