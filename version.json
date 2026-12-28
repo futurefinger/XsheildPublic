@@ -1,15 +1,15 @@
 {
-    "tag": "v3.0.0",
-    "version": "3.0.0",
-    "release_name": "KAVAXOR v3.0.0 \u2014 Global Rebrand & Sovereign AI Endpoint Security",
-    "published_at": "2026-12-11T06:46:16Z",
+    "tag": "v3.0.1",
+    "version": "3.0.1",
+    "release_name": "KAVAXOR v3.0.1 — Zero-Hang WebView2 Engine, Instant Exit & Smooth Recovery",
+    "published_at": "2026-12-27T05:17:00Z",
     "installer_file": "KAVAXOR_Setup.exe",
-    "installer_sha256": "c7209f3372ab47be7706827a1374dfdbc32c294c565e04c46d7b7863d27b9fba",
-    "installer_size": 50497752,
+    "installer_sha256": "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9",
+    "installer_size": 55351000,
     "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
     "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
-    "sha256": "c7209f3372ab47be7706827a1374dfdbc32c294c565e04c46d7b7863d27b9fba",
-    "portable_sha256": "f5f5e4f44e104aac30e02b53f7ac9f6126e75c4e9ee0e4ae05f2c7707f0d4134",
-    "size": 50497752,
-    "setup_sha256": "c7209f3372ab47be7706827a1374dfdbc32c294c565e04c46d7b7863d27b9fba"
+    "sha256": "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9",
+    "portable_sha256": "f64065b308bb58f7016e0ddc65d31cb79c0c84849eb6de63f1274325d34deb3d",
+    "size": 55351000,
+    "setup_sha256": "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9"
 }

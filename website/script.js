@@ -1,5 +1,5 @@
 /**
- * XShield Antivirus — Official Production Website JavaScript
+ * Kavaxor Antivirus — Official Production Website JavaScript
  * Pure Vanilla JavaScript & Hardware-Accelerated 60 FPS Visuals
  * Features:
  *  1. Cyber Matrix Neural Particle Canvas
@@ -388,51 +388,51 @@
      6. Dynamic Configuration Binding
      ========================================================================== */
   function initDynamicConfig() {
-    if (typeof XSHIELD_CONFIG === 'undefined') {
-      console.warn('XSHIELD_CONFIG is not defined. Falling back to default values.');
+    if (typeof KAVAXOR_CONFIG === 'undefined') {
+      console.warn('KAVAXOR_CONFIG is not defined. Falling back to default values.');
       return;
     }
 
     // Version text
     document.querySelectorAll('[data-config="version"]').forEach(el => {
-      el.textContent = `v${XSHIELD_CONFIG.version}`;
+      el.textContent = `v${KAVAXOR_CONFIG.version}`;
     });
 
     // Release Date
     document.querySelectorAll('[data-config="releaseDate"]').forEach(el => {
-      el.textContent = XSHIELD_CONFIG.releaseDate;
+      el.textContent = KAVAXOR_CONFIG.releaseDate;
     });
 
     // File Size
     document.querySelectorAll('[data-config="fileSize"]').forEach(el => {
-      el.textContent = XSHIELD_CONFIG.fileSize;
+      el.textContent = KAVAXOR_CONFIG.fileSize;
     });
 
     // Windows Compatibility
     document.querySelectorAll('[data-config="compatibility"]').forEach(el => {
-      el.textContent = XSHIELD_CONFIG.compatibility;
+      el.textContent = KAVAXOR_CONFIG.compatibility;
     });
 
     // SHA-256 Checksum
     document.querySelectorAll('[data-config="sha256"]').forEach(el => {
-      el.textContent = XSHIELD_CONFIG.checksumSha256;
+      el.textContent = KAVAXOR_CONFIG.checksumSha256;
     });
 
     // Direct Download Links
     document.querySelectorAll('[data-config="downloadLink"]').forEach(el => {
       if (el.tagName.toLowerCase() === 'a') {
-        el.setAttribute('href', XSHIELD_CONFIG.downloadUrl);
-        el.setAttribute('download', XSHIELD_CONFIG.downloadFileName);
+        el.setAttribute('href', KAVAXOR_CONFIG.downloadUrl);
+        el.setAttribute('download', KAVAXOR_CONFIG.downloadFileName);
       }
     });
 
     // Release Notes Dynamic Injection (if container exists)
     const notesContainer = document.getElementById('dynamic-release-notes');
-    if (notesContainer && Array.isArray(XSHIELD_CONFIG.releaseNotes)) {
+    if (notesContainer && Array.isArray(KAVAXOR_CONFIG.releaseNotes)) {
       notesContainer.innerHTML = '';
       const list = document.createElement('ul');
       list.className = 'release-notes-list';
-      XSHIELD_CONFIG.releaseNotes.forEach(note => {
+      KAVAXOR_CONFIG.releaseNotes.forEach(note => {
         const item = document.createElement('li');
         item.innerHTML = `<span class="release-bullet">✓</span> ${escapeHtml(note)}`;
         list.appendChild(item);
@@ -561,7 +561,7 @@
 
     const openModal = (src, caption) => {
       modalImg.src = src;
-      modalImg.alt = caption || 'XShield Screenshot';
+      modalImg.alt = caption || 'Kavaxor Screenshot';
       if (modalCaption) modalCaption.textContent = caption || '';
       modal.classList.add('lightbox-open');
       modal.setAttribute('aria-hidden', 'false');
@@ -792,13 +792,13 @@
     const badge = document.getElementById('floating-meditation-badge');
     if (!badge) return;
 
-    // Check if user has already purchased / activated XShield license
+    // Check if user has already purchased / activated Kavaxor license
     const isPurchased = (
-      localStorage.getItem('xshield_is_registered') === 'true' ||
-      localStorage.getItem('xshield_license_active') === 'true' ||
-      localStorage.getItem('xshield_tier') === 'lifetime' ||
-      localStorage.getItem('xshield_tier') === 'enterprise' ||
-      localStorage.getItem('xshield_tier') === 'pro'
+      localStorage.getItem('kavaxor_is_registered') === 'true' ||
+      localStorage.getItem('kavaxor_license_active') === 'true' ||
+      localStorage.getItem('kavaxor_tier') === 'lifetime' ||
+      localStorage.getItem('kavaxor_tier') === 'enterprise' ||
+      localStorage.getItem('kavaxor_tier') === 'pro'
     );
 
     if (isPurchased) {
@@ -818,14 +818,14 @@
     const badge = document.getElementById('web-currency-badge');
     if (!select) return;
 
-    const catalog = (typeof XSHIELD_CONFIG !== 'undefined' && XSHIELD_CONFIG.currencyPricing) ? XSHIELD_CONFIG.currencyPricing : null;
+    const catalog = (typeof KAVAXOR_CONFIG !== 'undefined' && KAVAXOR_CONFIG.currencyPricing) ? KAVAXOR_CONFIG.currencyPricing : null;
     if (!catalog) return;
 
     // Detect visitor currency from locale, timezone, or saved preference
     let detectedCurrency = 'INR';
     let isManual = false;
     try {
-      const saved = localStorage.getItem('xshield_web_currency');
+      const saved = localStorage.getItem('kavaxor_web_currency');
       if (saved && catalog[saved]) {
         detectedCurrency = saved;
         isManual = true;
@@ -917,7 +917,7 @@
 
     select.addEventListener('change', (e) => {
       const chosen = e.target.value;
-      try { localStorage.setItem('xshield_web_currency', chosen); } catch(e) {}
+      try { localStorage.setItem('kavaxor_web_currency', chosen); } catch(e) {}
       applyCurrency(chosen, true);
     });
 
@@ -927,6 +927,6 @@
   // Run on load and listen for license activation events
   syncFloatingBuyNowVisibility();
   window.addEventListener('storage', syncFloatingBuyNowVisibility);
-  window.addEventListener('xshield:license-updated', syncFloatingBuyNowVisibility);
+  window.addEventListener('kavaxor:license-updated', syncFloatingBuyNowVisibility);
 
 })();

@@ -12,22 +12,22 @@ const KAVAXOR_CONFIG = {
     description: "Kavaxor Antivirus helps protect your digital environment with security tools designed to detect threats, scan files, and help safeguard your Windows computer.",
     
     // Release Metadata
-    version: "3.0.0",
-    tag: "v3.0.0",
-    releaseDate: "December 11, 2026",
+    version: "3.0.1",
+    tag: "v3.0.1",
+    releaseDate: "December 28, 2026",
     
     // Installer Specifications
     installerName: "KAVAXOR_Setup.exe",
-    installerSize: "48.2 MB",
-    installerSizeBytes: 50497752,
+    installerSize: "52.8 MB",
+    installerSizeBytes: 55351000,
     downloadUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
     portableName: "KAVAXOR_v1.0.0_Portable.zip",
-    portableSize: "43.1 MB",
+    portableSize: "52.6 MB",
     portableUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_v1.0.0_Portable.zip",
     
     // Cryptographic Checksums
-    sha256: "c7209f3372ab47be7706827a1374dfdbc32c294c565e04c46d7b7863d27b9fba",
-    portableSha256: "f5f5e4f44e104aac30e02b53f7ac9f6126e75c4e9ee0e4ae05f2c7707f0d4134",
+    sha256: "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9",
+    portableSha256: "f64065b308bb58f7016e0ddc65d31cb79c0c84849eb6de63f1274325d34deb3d",
     
     // Compatibility & Architecture
     windowsCompatibility: "Windows 11, Windows 10, Windows Server 2022 / 2019 (64-bit)",
@@ -45,7 +45,9 @@ const KAVAXOR_CONFIG = {
     githubRepoUrl: "https://github.com/futurefinger/XsheildPublic",
     githubReleasesUrl: "https://github.com/futurefinger/XsheildPublic/releases",
     coreRepoUrl: "https://github.com/futurefinger/XSHEILD",
-    liveWebsiteUrl: "https://futurefinger.github.io/XsheildPublic/",
+    liveWebsiteUrl: "https://kavaxor.futurefingertech.com/",
+    cloudApiUrl: "https://kavaxor.futurefingertech.com",
+    adminPortalUrl: "https://kavaxor.futurefingertech.com/admin",
     
     // Relative Document Paths
     installationGuideUrl: "docs/installation.html",
@@ -54,6 +56,9 @@ const KAVAXOR_CONFIG = {
     
     // Release Changelog
     releaseNotes: [
+        "v3.0.1 Stability Hotfix: Eliminated WebView2 restore deadlocks, background JS evaluation storms, and slow cold-boot cache wipes",
+        "Instant Hide & Responsive Exit: Fixed hung window closing with reliable Alt+F4 double-close force exit, Shift+Click Close, Sidebar Exit button, and fail-safe Tray Exit",
+        "Smart GPU & UI Watchdog Self-Healing: Auto-expiring software GPU fallback + tray-paused animations keep idle CPU & RAM minimal",
         "Global Multi-Currency Sovereign Pricing & Intelligent Country Currency Auto-Detection",
         "Ultra-Compact Sacred Meditation Sentry HUD (116x110) with 3D/4D/5D Perspective Rings & 7 Jewel Chakras",
         "Bulletproof Instant Boot Failsafe: zero-freeze startup with immediate 1s dismissal on click or keypress",

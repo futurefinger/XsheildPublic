@@ -1,33 +1,33 @@
 /**
- * XShield Antivirus — Official Website Configuration
+ * Kavaxor Antivirus — Official Website Configuration
  * Single Source of Truth for product metadata, downloads, and specifications.
  * Owner: Future Finger Technologies | New Delhi, Delhi, India
  */
 
-const XSHIELD_CONFIG = {
-    productName: "XShield Antivirus",
-    brandName: "XShield",
-    tagline: "Your Digital World. Protected by XShield.",
+const KAVAXOR_CONFIG = {
+    productName: "Kavaxor Antivirus",
+    brandName: "Kavaxor",
+    tagline: "Your Digital World. Protected by Kavaxor.",
     subTagline: "Smart Security. Strong Protection. Complete Confidence.",
-    description: "XShield Antivirus helps protect your digital environment with security tools designed to detect threats, scan files, and help safeguard your Windows computer.",
+    description: "Kavaxor Antivirus helps protect your digital environment with security tools designed to detect threats, scan files, and help safeguard your Windows computer.",
     
     // Release Metadata
-    version: "2.6.30",
-    tag: "v2.6.30",
-    releaseDate: "November 23, 2026",
+    version: "3.0.1",
+    tag: "v3.0.1",
+    releaseDate: "December 28, 2026",
     
     // Installer Specifications
-    installerName: "XSHEILD_Setup.exe",
-    installerSize: "43.3 MB",
-    installerSizeBytes: 49776344,
-    downloadUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_Setup.exe",
-    portableName: "XSHEILD_v1.0.0_Portable.zip",
-    portableSize: "43.1 MB",
-    portableUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/XSHEILD_v1.0.0_Portable.zip",
+    installerName: "KAVAXOR_Setup.exe",
+    installerSize: "52.8 MB",
+    installerSizeBytes: 55351000,
+    downloadUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
+    portableName: "KAVAXOR_v1.0.0_Portable.zip",
+    portableSize: "52.6 MB",
+    portableUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_v1.0.0_Portable.zip",
     
     // Cryptographic Checksums
-    sha256: "8cf68eaa0add09b3e4165acc4f91e76ca6aa4d4f75f3dab98a17b70546429e6d",
-    portableSha256: "8cf68eaa0add09b3e4165acc4f91e76ca6aa4d4f75f3dab98a17b70546429e6d",
+    sha256: "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9",
+    portableSha256: "f64065b308bb58f7016e0ddc65d31cb79c0c84849eb6de63f1274325d34deb3d",
     
     // Compatibility & Architecture
     windowsCompatibility: "Windows 11, Windows 10, Windows Server 2022 / 2019 (64-bit)",
@@ -45,7 +45,9 @@ const XSHIELD_CONFIG = {
     githubRepoUrl: "https://github.com/futurefinger/XsheildPublic",
     githubReleasesUrl: "https://github.com/futurefinger/XsheildPublic/releases",
     coreRepoUrl: "https://github.com/futurefinger/XSHEILD",
-    liveWebsiteUrl: "https://futurefinger.github.io/XsheildPublic/",
+    liveWebsiteUrl: "https://kavaxor.futurefingertech.com/",
+    cloudApiUrl: "https://kavaxor.futurefingertech.com",
+    adminPortalUrl: "https://kavaxor.futurefingertech.com/admin",
     
     // Relative Document Paths
     installationGuideUrl: "docs/installation.html",
@@ -54,6 +56,9 @@ const XSHIELD_CONFIG = {
     
     // Release Changelog
     releaseNotes: [
+        "v3.0.1 Stability Hotfix: Eliminated WebView2 restore deadlocks, background JS evaluation storms, and slow cold-boot cache wipes",
+        "Instant Hide & Responsive Exit: Fixed hung window closing with reliable Alt+F4 double-close force exit, Shift+Click Close, Sidebar Exit button, and fail-safe Tray Exit",
+        "Smart GPU & UI Watchdog Self-Healing: Auto-expiring software GPU fallback + tray-paused animations keep idle CPU & RAM minimal",
         "Global Multi-Currency Sovereign Pricing & Intelligent Country Currency Auto-Detection",
         "Ultra-Compact Sacred Meditation Sentry HUD (116x110) with 3D/4D/5D Perspective Rings & 7 Jewel Chakras",
         "Bulletproof Instant Boot Failsafe: zero-freeze startup with immediate 1s dismissal on click or keypress",
@@ -182,5 +187,5 @@ const XSHIELD_CONFIG = {
 
 // Export for module environments if needed
 if (typeof module !== 'undefined' && module.exports) {
-    module.exports = XSHIELD_CONFIG;
+    module.exports = KAVAXOR_CONFIG;
 }
