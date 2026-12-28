@@ -13,7 +13,7 @@
     "ui_status": "HEALTHY",
     "webview2_version": "159.0.4402.78",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 1730.0,
+    "last_ui_load_ms": 3034.0,
     "ipc_hang_count": 709,
     "blank_screen_count": 7,
     "slow_ipc_calls": [
@@ -45,6 +45,12 @@
     ],
     "recent_issues": [
       {
+        "timestamp": "2026-12-28 13:48:21 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_gaming_mode_status took 3419ms | {\"view\": \"dashboard\"}"
+      },
+      {
         "timestamp": "2026-12-28 13:32:07 UTC",
         "code": "SLOW_IPC",
         "severity": "WARNING",
@@ -67,16 +73,10 @@
         "code": "IPC_TIMEOUT",
         "severity": "HIGH",
         "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-27 04:17:13 UTC",
-        "code": "IPC_TIMEOUT",
-        "severity": "HIGH",
-        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
       }
     ]
   },
   "registered_at": "28 Dec 2026",
-  "last_sync_timestamp": "2026-12-28T13:42:42.132349+00:00",
-  "last_sync_ist": "2026-12-28 19:12:42 IST"
+  "last_sync_timestamp": "2026-12-28T13:48:20.723053+00:00",
+  "last_sync_ist": "2026-12-28 19:18:20 IST"
 }
