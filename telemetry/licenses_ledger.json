@@ -4,7 +4,7 @@
       "key_code": "FFT-FREE-PRO",
       "plan": "PRO",
       "hostname": "DESKTOP-AVE90GM",
-      "activated_at": "2026-12-30T05:08:20.779269+00:00",
+      "activated_at": "2026-12-30T12:12:44.117309+00:00",
       "agent_version": "3.0.1",
       "status": "ACTIVE"
     },
@@ -26,5 +26,5 @@
     }
   },
   "total_active_seats": 3,
-  "updated_at": "2026-12-30T05:32:49.096583+00:00"
+  "updated_at": "2026-12-30T12:12:44.117309+00:00"
 }
