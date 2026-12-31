@@ -13,8 +13,8 @@
     "ui_status": "HEALTHY",
     "webview2_version": "159.0.4402.78",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 1637.0,
-    "ipc_hang_count": 716,
+    "last_ui_load_ms": 1951.0,
+    "ipc_hang_count": 717,
     "blank_screen_count": 12,
     "slow_ipc_calls": [
       {
@@ -45,6 +45,24 @@
     ],
     "recent_issues": [
       {
+        "timestamp": "2026-12-31 15:06:08 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_security_posture_score took 3135ms | {\"view\": \"dashboard\"}"
+      },
+      {
+        "timestamp": "2026-12-31 15:05:08 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_system_telemetry took 4301ms | {\"view\": \"dashboard\"}"
+      },
+      {
+        "timestamp": "2026-12-31 15:04:31 UTC",
+        "code": "IPC_TIMEOUT",
+        "severity": "HIGH",
+        "detail": "get_usb_auto_shield_status timed out (>5000ms) | {\"view\": \"dashboard\"}"
+      },
+      {
         "timestamp": "2026-12-31 15:04:01 UTC",
         "code": "SLOW_IPC",
         "severity": "WARNING",
@@ -55,28 +73,10 @@
         "code": "IPC_TIMEOUT",
         "severity": "HIGH",
         "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-31 14:59:56 UTC",
-        "code": "IPC_TIMEOUT",
-        "severity": "HIGH",
-        "detail": "get_usb_drives timed out (>5000ms) | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-31 14:59:48 UTC",
-        "code": "UI_HANG",
-        "severity": "HIGH",
-        "detail": "Main UI thread stalled for 3631ms in view 'dashboard' | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-31 13:54:25 UTC",
-        "code": "WEBVIEW2_BLANK_SCREEN",
-        "severity": "CRITICAL",
-        "detail": "Blank UI persisted after GPU fallback reload"
       }
     ]
   },
   "registered_at": "31 Dec 2026",
-  "last_sync_timestamp": "2026-12-31T15:04:01.642441+00:00",
-  "last_sync_ist": "2026-12-31 20:34:01 IST"
+  "last_sync_timestamp": "2026-12-31T15:28:23.654365+00:00",
+  "last_sync_ist": "2026-12-31 20:58:23 IST"
 }
