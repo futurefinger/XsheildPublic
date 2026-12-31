@@ -18,7 +18,7 @@
         "gpu_mode": "software-fallback",
         "last_ui_load_ms": 1210.0,
         "ipc_hang_count": 713,
-        "blank_screen_count": 9,
+        "blank_screen_count": 10,
         "slow_ipc_calls": [
           {
             "timestamp": "2026-12-28 14:07:36 UTC",
@@ -48,6 +48,12 @@
         ],
         "recent_issues": [
           {
+            "timestamp": "2026-12-31 13:50:30 UTC",
+            "code": "WEBVIEW2_BLANK_SCREEN",
+            "severity": "CRITICAL",
+            "detail": "WebView2 failed to confirm DOM paint within 14s (suspected GPU/renderer blank window)"
+          },
+          {
             "timestamp": "2026-12-31 08:21:01 UTC",
             "code": "WEBVIEW2_BLANK_SCREEN",
             "severity": "CRITICAL",
@@ -70,18 +76,12 @@
             "code": "SLOW_IPC",
             "severity": "WARNING",
             "detail": "get_system_telemetry took 4164ms | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-28 14:10:13 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "check_active_usb_devices took 4031ms | {\"view\": \"dashboard\"}"
           }
         ]
       },
       "registered_at": "31 Dec 2026",
-      "last_sync_timestamp": "2026-12-31T13:50:05.541189+00:00",
-      "last_sync_ist": "2026-12-31 19:20:05 IST"
+      "last_sync_timestamp": "2026-12-31T13:51:29.088153+00:00",
+      "last_sync_ist": "2026-12-31 19:21:29 IST"
     },
     "6c00edefaf6a7ebdb6b5f92b": {
       "device_id": "6c00edefaf6a7ebdb6b5f92b",
@@ -110,5 +110,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-31T13:50:05.541189+00:00"
+  "updated_at": "2026-12-31T13:51:29.088153+00:00"
 }
