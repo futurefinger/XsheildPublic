@@ -10,12 +10,12 @@
   "days_remaining": 0,
   "protection_status": "ARMED_AND_ACTIVE",
   "ui_health": {
-    "ui_status": "GPU_FALLBACK_ACTIVE",
+    "ui_status": "HEALTHY",
     "webview2_version": "159.0.4402.78",
-    "gpu_mode": "software-fallback",
-    "last_ui_load_ms": 1210.0,
+    "gpu_mode": "hardware",
+    "last_ui_load_ms": 1006.0,
     "ipc_hang_count": 713,
-    "blank_screen_count": 10,
+    "blank_screen_count": 12,
     "slow_ipc_calls": [
       {
         "timestamp": "2026-12-28 14:07:36 UTC",
@@ -45,6 +45,18 @@
     ],
     "recent_issues": [
       {
+        "timestamp": "2026-12-31 13:54:25 UTC",
+        "code": "WEBVIEW2_BLANK_SCREEN",
+        "severity": "CRITICAL",
+        "detail": "Blank UI persisted after GPU fallback reload"
+      },
+      {
+        "timestamp": "2026-12-31 13:51:34 UTC",
+        "code": "WEBVIEW2_BLANK_SCREEN",
+        "severity": "CRITICAL",
+        "detail": "Blank UI persisted after GPU fallback reload"
+      },
+      {
         "timestamp": "2026-12-31 13:50:30 UTC",
         "code": "WEBVIEW2_BLANK_SCREEN",
         "severity": "CRITICAL",
@@ -61,22 +73,10 @@
         "code": "WEBVIEW2_BLANK_SCREEN",
         "severity": "CRITICAL",
         "detail": "WebView2 failed to confirm DOM paint within 14s (suspected GPU/renderer blank window)"
-      },
-      {
-        "timestamp": "2026-12-28 16:03:29 UTC",
-        "code": "UI_HANG",
-        "severity": "HIGH",
-        "detail": "Main UI thread stalled for 5357ms in view 'dashboard' | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-28 15:18:41 UTC",
-        "code": "SLOW_IPC",
-        "severity": "WARNING",
-        "detail": "get_system_telemetry took 4164ms | {\"view\": \"dashboard\"}"
       }
     ]
   },
   "registered_at": "31 Dec 2026",
-  "last_sync_timestamp": "2026-12-31T13:51:29.088153+00:00",
-  "last_sync_ist": "2026-12-31 19:21:29 IST"
+  "last_sync_timestamp": "2026-12-31T14:59:33.025355+00:00",
+  "last_sync_ist": "2026-12-31 20:29:33 IST"
 }
