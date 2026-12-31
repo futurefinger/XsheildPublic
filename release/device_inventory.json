@@ -16,8 +16,8 @@
         "ui_status": "HEALTHY",
         "webview2_version": "159.0.4402.78",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": 1752.0,
-        "ipc_hang_count": 721,
+        "last_ui_load_ms": 830.0,
+        "ipc_hang_count": 723,
         "blank_screen_count": 12,
         "slow_ipc_calls": [
           {
@@ -48,6 +48,24 @@
         ],
         "recent_issues": [
           {
+            "timestamp": "2026-12-31 16:04:21 UTC",
+            "code": "SLOW_IPC",
+            "severity": "WARNING",
+            "detail": "get_push_notifications took 2560ms | {\"view\": \"dashboard\"}"
+          },
+          {
+            "timestamp": "2026-12-31 16:04:15 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "get_usb_auto_shield_status timed out (>5000ms) | {\"view\": \"dashboard\"}"
+          },
+          {
+            "timestamp": "2026-12-31 16:03:22 UTC",
+            "code": "IPC_TIMEOUT",
+            "severity": "HIGH",
+            "detail": "check_active_usb_devices timed out (>5000ms) | {\"view\": \"dashboard\"}"
+          },
+          {
             "timestamp": "2026-12-31 15:59:16 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
@@ -58,30 +76,12 @@
             "code": "SLOW_IPC",
             "severity": "WARNING",
             "detail": "get_usb_auto_shield_status took 3420ms | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-31 15:51:41 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "get_usb_auto_shield_status took 2880ms | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-31 15:51:35 UTC",
-            "code": "UI_HANG",
-            "severity": "HIGH",
-            "detail": "Main UI thread stalled for 4249ms in view 'dashboard' | {\"view\": \"dashboard\"}"
-          },
-          {
-            "timestamp": "2026-12-31 15:40:05 UTC",
-            "code": "IPC_TIMEOUT",
-            "severity": "HIGH",
-            "detail": "check_active_usb_devices timed out (>5000ms) | {\"view\": \"dashboard\"}"
           }
         ]
       },
       "registered_at": "31 Dec 2026",
-      "last_sync_timestamp": "2026-12-31T16:03:14.873758+00:00",
-      "last_sync_ist": "2026-12-31 21:33:14 IST"
+      "last_sync_timestamp": "2026-12-31T16:05:12.025269+00:00",
+      "last_sync_ist": "2026-12-31 21:35:12 IST"
     },
     "6c00edefaf6a7ebdb6b5f92b": {
       "device_id": "6c00edefaf6a7ebdb6b5f92b",
@@ -110,5 +110,5 @@
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2026-12-31T16:03:14.873758+00:00"
+  "updated_at": "2026-12-31T16:05:12.025269+00:00"
 }
