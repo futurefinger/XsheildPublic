@@ -12,22 +12,22 @@ const KAVAXOR_CONFIG = {
     description: "Kavaxor Antivirus helps protect your digital environment with security tools designed to detect threats, scan files, and help safeguard your Windows computer.",
     
     // Release Metadata
-    version: "3.0.1",
-    tag: "v3.0.1",
-    releaseDate: "December 28, 2026",
+    version: "3.0.2",
+    tag: "v3.0.2",
+    releaseDate: "December 31, 2026",
     
     // Installer Specifications
     installerName: "KAVAXOR_Setup.exe",
     installerSize: "52.8 MB",
-    installerSizeBytes: 55351000,
+    installerSizeBytes: 55401176,
     downloadUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
     portableName: "KAVAXOR_v1.0.0_Portable.zip",
     portableSize: "52.6 MB",
     portableUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_v1.0.0_Portable.zip",
     
     // Cryptographic Checksums
-    sha256: "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9",
-    portableSha256: "f64065b308bb58f7016e0ddc65d31cb79c0c84849eb6de63f1274325d34deb3d",
+    sha256: "074e846325f864356c364cb2708c64d6c8655b1f7fc8bc9317f210d754732600",
+    portableSha256: "c1df5b1bccf39ec025591e7f90f096cac449d1d248941105ce1c855db0644e91",
     
     // Compatibility & Architecture
     windowsCompatibility: "Windows 11, Windows 10, Windows Server 2022 / 2019 (64-bit)",
@@ -56,7 +56,9 @@ const KAVAXOR_CONFIG = {
     
     // Release Changelog
     releaseNotes: [
-        "v3.0.1 Stability Hotfix: Eliminated WebView2 restore deadlocks, background JS evaluation storms, and slow cold-boot cache wipes",
+        "v3.0.2 USB Autorun & Worm Defense: Deep detection & neutralization for malicious autorun.inf exploits, RECYCLER/System payloads, folder-masquerade executables, nested .lnk shortcut worms, and recursive hidden victim folder recovery",
+        "Zero False-Positive USB Quarantine & ReadError Guard: Fixed Clean (Cached) and transient FileNotFoundError misclassifications during USB and real-time scans",
+        "v3.0.2 Stability Hotfix: Eliminated WebView2 restore deadlocks, background JS evaluation storms, and slow cold-boot cache wipes",
         "Instant Hide & Responsive Exit: Fixed hung window closing with reliable Alt+F4 double-close force exit, Shift+Click Close, Sidebar Exit button, and fail-safe Tray Exit",
         "Smart GPU & UI Watchdog Self-Healing: Auto-expiring software GPU fallback + tray-paused animations keep idle CPU & RAM minimal",
         "Global Multi-Currency Sovereign Pricing & Intelligent Country Currency Auto-Detection",

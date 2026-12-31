@@ -1,15 +1,15 @@
 {
-    "tag": "v3.0.1",
-    "version": "3.0.1",
-    "release_name": "KAVAXOR v3.0.1 — Zero-Hang WebView2 Engine, Instant Exit & Smooth Recovery",
-    "published_at": "2026-12-27T05:17:00Z",
+    "tag": "v3.0.2",
+    "version": "3.0.2",
+    "release_name": "KAVAXOR v3.0.2 — USB Autorun & Shortcut Worm Defense + Zero False-Positive Disinfection",
+    "published_at": "2026-12-31T07:35:00Z",
     "installer_file": "KAVAXOR_Setup.exe",
-    "installer_sha256": "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9",
-    "installer_size": 55351000,
+    "installer_sha256": "074e846325f864356c364cb2708c64d6c8655b1f7fc8bc9317f210d754732600",
+    "installer_size": 55401176,
     "download_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
     "raw_url": "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
-    "sha256": "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9",
-    "portable_sha256": "f64065b308bb58f7016e0ddc65d31cb79c0c84849eb6de63f1274325d34deb3d",
-    "size": 55351000,
-    "setup_sha256": "0bfe4b39060c8abf5bafea8ecf089d8dad647f5647b4c37b477b9e012be796c9"
+    "sha256": "074e846325f864356c364cb2708c64d6c8655b1f7fc8bc9317f210d754732600",
+    "portable_sha256": "c1df5b1bccf39ec025591e7f90f096cac449d1d248941105ce1c855db0644e91",
+    "size": 55401176,
+    "setup_sha256": "074e846325f864356c364cb2708c64d6c8655b1f7fc8bc9317f210d754732600"
 }
