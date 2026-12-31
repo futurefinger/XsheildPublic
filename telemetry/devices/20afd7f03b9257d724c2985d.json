@@ -13,8 +13,8 @@
     "ui_status": "HEALTHY",
     "webview2_version": "159.0.4402.78",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 661.0,
-    "ipc_hang_count": 718,
+    "last_ui_load_ms": 668.0,
+    "ipc_hang_count": 719,
     "blank_screen_count": 12,
     "slow_ipc_calls": [
       {
@@ -45,6 +45,12 @@
     ],
     "recent_issues": [
       {
+        "timestamp": "2026-12-31 15:40:05 UTC",
+        "code": "IPC_TIMEOUT",
+        "severity": "HIGH",
+        "detail": "check_active_usb_devices timed out (>5000ms) | {\"view\": \"dashboard\"}"
+      },
+      {
         "timestamp": "2026-12-31 15:39:02 UTC",
         "code": "SLOW_IPC",
         "severity": "WARNING",
@@ -67,16 +73,10 @@
         "code": "SLOW_IPC",
         "severity": "WARNING",
         "detail": "get_security_posture_score took 3135ms | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2026-12-31 15:05:08 UTC",
-        "code": "SLOW_IPC",
-        "severity": "WARNING",
-        "detail": "get_system_telemetry took 4301ms | {\"view\": \"dashboard\"}"
       }
     ]
   },
   "registered_at": "31 Dec 2026",
-  "last_sync_timestamp": "2026-12-31T15:40:01.540794+00:00",
-  "last_sync_ist": "2026-12-31 21:10:01 IST"
+  "last_sync_timestamp": "2026-12-31T15:45:34.965361+00:00",
+  "last_sync_ist": "2026-12-31 21:15:34 IST"
 }
