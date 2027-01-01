@@ -13,8 +13,8 @@
     "ui_status": "HEALTHY",
     "webview2_version": "159.0.4402.78",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 1010.0,
-    "ipc_hang_count": 728,
+    "last_ui_load_ms": 5286.0,
+    "ipc_hang_count": 729,
     "blank_screen_count": 12,
     "slow_ipc_calls": [
       {
@@ -45,6 +45,12 @@
     ],
     "recent_issues": [
       {
+        "timestamp": "2027-01-01 08:41:46 UTC",
+        "code": "IPC_TIMEOUT",
+        "severity": "HIGH",
+        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
+      },
+      {
         "timestamp": "2027-01-01 08:39:42 UTC",
         "code": "IPC_TIMEOUT",
         "severity": "HIGH",
@@ -67,16 +73,10 @@
         "code": "SLOW_IPC",
         "severity": "WARNING",
         "detail": "get_security_posture_score() blocked for 4890.0ms"
-      },
-      {
-        "timestamp": "2027-01-01 07:14:30 UTC",
-        "code": "IPC_TIMEOUT",
-        "severity": "HIGH",
-        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
       }
     ]
   },
   "registered_at": "01 Jan 2027",
-  "last_sync_timestamp": "2027-01-01T08:41:40.673153+00:00",
-  "last_sync_ist": "2027-01-01 14:11:40 IST"
+  "last_sync_timestamp": "2027-01-01T08:50:05.576861+00:00",
+  "last_sync_ist": "2027-01-01 14:20:05 IST"
 }
