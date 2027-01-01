@@ -10,10 +10,10 @@
   "days_remaining": 0,
   "protection_status": "ARMED_AND_ACTIVE",
   "ui_health": {
-    "ui_status": "IPC_TIMEOUT",
+    "ui_status": "HEALTHY",
     "webview2_version": "159.0.4402.78",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 6930.0,
+    "last_ui_load_ms": 2590.0,
     "ipc_hang_count": 732,
     "blank_screen_count": 12,
     "slow_ipc_calls": [
@@ -77,6 +77,6 @@
     ]
   },
   "registered_at": "01 Jan 2027",
-  "last_sync_timestamp": "2027-01-01T08:57:34.142602+00:00",
-  "last_sync_ist": "2027-01-01 14:27:34 IST"
+  "last_sync_timestamp": "2027-01-01T09:03:59.569122+00:00",
+  "last_sync_ist": "2027-01-01 14:33:59 IST"
 }
