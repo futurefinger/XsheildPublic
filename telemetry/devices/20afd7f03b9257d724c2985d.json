@@ -10,11 +10,11 @@
   "days_remaining": 0,
   "protection_status": "ARMED_AND_ACTIVE",
   "ui_health": {
-    "ui_status": "HEALTHY",
+    "ui_status": "UI_HANG_DETECTED",
     "webview2_version": "159.0.4402.78",
     "gpu_mode": "hardware",
-    "last_ui_load_ms": 5286.0,
-    "ipc_hang_count": 729,
+    "last_ui_load_ms": 864.0,
+    "ipc_hang_count": 731,
     "blank_screen_count": 12,
     "slow_ipc_calls": [
       {
@@ -45,6 +45,24 @@
     ],
     "recent_issues": [
       {
+        "timestamp": "2027-01-01 08:52:29 UTC",
+        "code": "UI_HANG",
+        "severity": "HIGH",
+        "detail": "Main UI thread stalled for 3615ms in view 'dashboard' | {\"view\": \"dashboard\"}"
+      },
+      {
+        "timestamp": "2027-01-01 08:50:13 UTC",
+        "code": "SLOW_IPC",
+        "severity": "WARNING",
+        "detail": "get_clipboard_shield_status took 4185ms | {\"view\": \"dashboard\"}"
+      },
+      {
+        "timestamp": "2027-01-01 08:50:06 UTC",
+        "code": "IPC_TIMEOUT",
+        "severity": "HIGH",
+        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
+      },
+      {
         "timestamp": "2027-01-01 08:41:46 UTC",
         "code": "IPC_TIMEOUT",
         "severity": "HIGH",
@@ -55,28 +73,10 @@
         "code": "IPC_TIMEOUT",
         "severity": "HIGH",
         "detail": "get_wifi_sentry_status timed out (>5000ms) | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2027-01-01 07:14:47 UTC",
-        "code": "IPC_TIMEOUT",
-        "severity": "HIGH",
-        "detail": "get_system_telemetry timed out (>5000ms) | {\"view\": \"dashboard\"}"
-      },
-      {
-        "timestamp": "2027-01-01 07:14:35 UTC",
-        "code": "SLOW_IPC",
-        "severity": "WARNING",
-        "detail": "get_wifi_sentry_status() blocked for 4047.0ms"
-      },
-      {
-        "timestamp": "2027-01-01 07:14:35 UTC",
-        "code": "SLOW_IPC",
-        "severity": "WARNING",
-        "detail": "get_security_posture_score() blocked for 4890.0ms"
       }
     ]
   },
   "registered_at": "01 Jan 2027",
-  "last_sync_timestamp": "2027-01-01T08:50:05.576861+00:00",
-  "last_sync_ist": "2027-01-01 14:20:05 IST"
+  "last_sync_timestamp": "2027-01-01T08:53:00.550406+00:00",
+  "last_sync_ist": "2027-01-01 14:23:00 IST"
 }
