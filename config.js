@@ -12,22 +12,22 @@ const KAVAXOR_CONFIG = {
     description: "Kavaxor Antivirus helps protect your digital environment with security tools designed to detect threats, scan files, and help safeguard your Windows computer.",
     
     // Release Metadata
-    version: "3.0.3",
-    tag: "v3.0.3",
+    version: "3.0.4",
+    tag: "v3.0.4",
     releaseDate: "January 1, 2027",
     
     // Installer Specifications
     installerName: "KAVAXOR_Setup.exe",
     installerSize: "52.9 MB",
-    installerSizeBytes: 55439064,
-    downloadUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_Setup.exe",
-    portableName: "KAVAXOR_v1.0.0_Portable.zip",
+    installerSizeBytes: 55460568,
+    downloadUrl: "https://github.com/futurefinger/XsheildPublic/releases/download/v3.0.4/KAVAXOR_Setup.exe",
+    portableName: "KAVAXOR_Portable.zip",
     portableSize: "52.7 MB",
-    portableUrl: "https://raw.githubusercontent.com/futurefinger/XsheildPublic/main/release/KAVAXOR_v1.0.0_Portable.zip",
+    portableUrl: "https://github.com/futurefinger/XsheildPublic/releases/download/v3.0.4/KAVAXOR_Portable.zip",
     
     // Cryptographic Checksums
-    sha256: "7201d8e0f28e23d11d151cbcf4880f91ca4fe84f07cf11db751348e94c5fd396",
-    portableSha256: "aa9155c708e131fe9f1d8fa985ede04c0cd428400b8739daef9c6a232032eae8",
+    sha256: "388820288f9e6c9fff37e68d80d6126e6d3793e6d2251c6698c963c4f5f94366",
+    portableSha256: "8a9547a3ffc124487198b066a87c4709ac4730efca0591efc3900cd0018a0003",
     
     // Compatibility & Architecture
     windowsCompatibility: "Windows 11, Windows 10, Windows Server 2022 / 2019 (64-bit)",
@@ -56,6 +56,9 @@ const KAVAXOR_CONFIG = {
     
     // Release Changelog
     releaseNotes: [
+        "v3.0.4 Authenticode Trust & False-Positive Shield: WinVerifyTrust verification prevents heuristic quarantine of legitimate vendor-signed utilities",
+        "v3.0.4 Zero-Stall Telemetry & Audits: Native Windows Registry firewall audits + TTL-cached IPC getters eliminate >5s dashboard waits",
+        "Clean GitHub Releases + VPS CDN Distribution: Moved >50 MB setup binaries to GitHub Releases & HTTPS CDN with Microsoft WDSI submission manifest",
         "v3.0.3 USB Autorun & Worm Defense: Deep detection & neutralization for malicious autorun.inf exploits, RECYCLER/System payloads, folder-masquerade executables, nested .lnk shortcut worms, and recursive hidden victim folder recovery",
         "Zero False-Positive USB Quarantine & ReadError Guard: Fixed Clean (Cached) and transient FileNotFoundError misclassifications during USB and real-time scans",
         "v3.0.3 Stability Hotfix: Eliminated WebView2 restore deadlocks, background JS evaluation storms, and slow cold-boot cache wipes",
