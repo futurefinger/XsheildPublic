@@ -7,7 +7,7 @@
       "os_platform": "Windows 11 (10.0.26200)",
       "architecture": "AMD64",
       "cpu_count": 2,
-      "agent_version": "3.0.4",
+      "agent_version": "3.0.3",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
@@ -16,72 +16,72 @@
         "ui_status": "HEALTHY",
         "webview2_version": "159.0.4402.78",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": 3845.0,
-        "ipc_hang_count": 743,
+        "last_ui_load_ms": 2590.0,
+        "ipc_hang_count": 732,
         "blank_screen_count": 12,
         "slow_ipc_calls": [
           {
-            "timestamp": "2027-01-02 07:37:17 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 2593.0
-          },
-          {
-            "timestamp": "2027-01-02 07:27:37 UTC",
+            "timestamp": "2027-01-01 08:57:36 UTC",
             "method": "get_wifi_sentry_status",
-            "duration_ms": 14234.0
+            "duration_ms": 7969.0
           },
           {
-            "timestamp": "2027-01-02 07:27:18 UTC",
-            "method": "get_security_posture_score",
-            "duration_ms": 5781.0
+            "timestamp": "2027-01-01 07:14:35 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 4047.0
           },
           {
-            "timestamp": "2027-01-02 07:19:22 UTC",
+            "timestamp": "2027-01-01 07:14:35 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 3625.0
+            "duration_ms": 4890.0
           },
           {
-            "timestamp": "2027-01-02 07:15:03 UTC",
+            "timestamp": "2026-12-28 14:07:36 UTC",
             "method": "get_security_posture_score",
-            "duration_ms": 2547.0
+            "duration_ms": 7875.0
+          },
+          {
+            "timestamp": "2026-12-28 13:32:03 UTC",
+            "method": "get_wifi_sentry_status",
+            "duration_ms": 3484.0
           }
         ],
         "recent_issues": [
           {
-            "timestamp": "2027-01-02 07:37:22 UTC",
+            "timestamp": "2027-01-01 08:57:36 UTC",
             "code": "SLOW_IPC",
             "severity": "WARNING",
-            "detail": "get_wifi_sentry_status took 3626ms | {\"view\": \"dashboard\"}"
+            "detail": "get_wifi_sentry_status() blocked for 7969.0ms"
           },
           {
-            "timestamp": "2027-01-02 07:37:18 UTC",
+            "timestamp": "2027-01-01 08:57:33 UTC",
             "code": "IPC_TIMEOUT",
             "severity": "HIGH",
-            "detail": "get_security_posture_score timed out (>5000ms) | {\"view\": \"dashboard\"}"
+            "detail": "get_wifi_sentry_status timed out (>5000ms) | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2027-01-02 07:37:17 UTC",
+            "timestamp": "2027-01-01 08:57:24 UTC",
             "code": "SLOW_IPC",
             "severity": "WARNING",
-            "detail": "get_security_posture_score() blocked for 2593.0ms"
+            "detail": "get_system_telemetry took 2682ms | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2027-01-02 07:36:36 UTC",
-            "code": "SLOW_IPC",
-            "severity": "WARNING",
-            "detail": "get_system_telemetry took 3146ms | {\"view\": \"dashboard\"}"
+            "timestamp": "2027-01-01 08:52:29 UTC",
+            "code": "UI_HANG",
+            "severity": "HIGH",
+            "detail": "Main UI thread stalled for 3615ms in view 'dashboard' | {\"view\": \"dashboard\"}"
           },
           {
-            "timestamp": "2027-01-02 07:35:42 UTC",
+            "timestamp": "2027-01-01 08:50:13 UTC",
             "code": "SLOW_IPC",
             "severity": "WARNING",
-            "detail": "get_push_notifications took 4761ms | {\"view\": \"dashboard\"}"
+            "detail": "get_clipboard_shield_status took 4185ms | {\"view\": \"dashboard\"}"
           }
         ]
       },
-      "registered_at": "02 Jan 2027",
-      "last_sync_timestamp": "2027-01-02T07:41:45.360970+00:00",
-      "last_sync_ist": "2027-01-02 13:11:45 IST"
+      "registered_at": "01 Jan 2027",
+      "last_sync_timestamp": "2027-01-01T09:03:59.569122+00:00",
+      "last_sync_ist": "2027-01-01 14:33:59 IST"
     },
     "6c00edefaf6a7ebdb6b5f92b": {
       "device_id": "6c00edefaf6a7ebdb6b5f92b",
@@ -89,7 +89,7 @@
       "os_platform": "Windows 11 (10.0.26300)",
       "architecture": "AMD64",
       "cpu_count": 12,
-      "agent_version": "3.0.4",
+      "agent_version": "3.0.3",
       "plan_tier": "TRIAL",
       "is_trial": true,
       "days_remaining": 0,
@@ -98,17 +98,17 @@
         "ui_status": "HEALTHY",
         "webview2_version": "159.0.4402.78",
         "gpu_mode": "hardware",
-        "last_ui_load_ms": 833.0,
+        "last_ui_load_ms": 850.0,
         "ipc_hang_count": 0,
         "blank_screen_count": 0,
         "slow_ipc_calls": [],
         "recent_issues": []
       },
-      "registered_at": "02 Jan 2027",
-      "last_sync_timestamp": "2027-01-02T06:17:05.552326+00:00",
-      "last_sync_ist": "2027-01-02 11:47:05 IST"
+      "registered_at": "01 Jan 2027",
+      "last_sync_timestamp": "2027-01-01T09:33:38.727651+00:00",
+      "last_sync_ist": "2027-01-01 15:03:38 IST"
     }
   },
   "total_registered_devices": 2,
-  "updated_at": "2027-01-02T07:41:45.360970+00:00"
+  "updated_at": "2027-01-01T09:33:38.727651+00:00"
 }

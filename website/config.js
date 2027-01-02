@@ -19,15 +19,15 @@ const KAVAXOR_CONFIG = {
     // Installer Specifications
     installerName: "KAVAXOR_Setup.exe",
     installerSize: "52.9 MB",
-    installerSizeBytes: 55460568,
+    installerSizeBytes: 55471832,
     downloadUrl: "https://github.com/futurefinger/XsheildPublic/releases/download/v3.0.4/KAVAXOR_Setup.exe",
     portableName: "KAVAXOR_Portable.zip",
-    portableSize: "52.7 MB",
+    portableSize: "52.8 MB",
     portableUrl: "https://github.com/futurefinger/XsheildPublic/releases/download/v3.0.4/KAVAXOR_Portable.zip",
     
     // Cryptographic Checksums
-    sha256: "388820288f9e6c9fff37e68d80d6126e6d3793e6d2251c6698c963c4f5f94366",
-    portableSha256: "8a9547a3ffc124487198b066a87c4709ac4730efca0591efc3900cd0018a0003",
+    sha256: "539fd4c23e196af4d5cfe11e263ce784cc336eaacec3e8351e73cc02339c2a98",
+    portableSha256: "39aadebc92ced200c183680ad4ed31f809cdccdfa185ab001c3eeedf0697e375",
     
     // Compatibility & Architecture
     windowsCompatibility: "Windows 11, Windows 10, Windows Server 2022 / 2019 (64-bit)",
@@ -56,6 +56,7 @@ const KAVAXOR_CONFIG = {
     
     // Release Changelog
     releaseNotes: [
+        "v3.0.4 AI Voice Anti-Flood Guard: Per-category speech cooldowns, single-slot dispatch, and removal of duplicate JS/Python alert speech during threat detections",
         "v3.0.4 Authenticode Trust & False-Positive Shield: WinVerifyTrust verification prevents heuristic quarantine of legitimate vendor-signed utilities",
         "v3.0.4 Zero-Stall Telemetry & Audits: Native Windows Registry firewall audits + TTL-cached IPC getters eliminate >5s dashboard waits",
         "Clean GitHub Releases + VPS CDN Distribution: Moved >50 MB setup binaries to GitHub Releases & HTTPS CDN with Microsoft WDSI submission manifest",

@@ -1,17 +1,17 @@
 {
     "tag": "v3.0.4",
     "version": "3.0.4",
-    "release_name": "KAVAXOR v3.0.4 — Trusted Authenticode PE Allowlist, Native Registry Audits & WDSI Readiness",
-    "published_at": "2027-01-01T11:10:00Z",
+    "release_name": "KAVAXOR v3.0.4 — Trusted Authenticode PE Allowlist, Native Registry Audits & Voice Anti-Flood Guard",
+    "published_at": "2027-01-02T07:45:00Z",
     "installer_file": "KAVAXOR_Setup.exe",
-    "installer_sha256": "388820288f9e6c9fff37e68d80d6126e6d3793e6d2251c6698c963c4f5f94366",
-    "installer_size": 55460568,
+    "installer_sha256": "539fd4c23e196af4d5cfe11e263ce784cc336eaacec3e8351e73cc02339c2a98",
+    "installer_size": 55471832,
     "download_url": "https://github.com/futurefinger/XsheildPublic/releases/download/v3.0.4/KAVAXOR_Setup.exe",
     "raw_url": "https://kavaxor.futurefingertech.com/release/KAVAXOR_Setup.exe",
-    "sha256": "388820288f9e6c9fff37e68d80d6126e6d3793e6d2251c6698c963c4f5f94366",
+    "sha256": "539fd4c23e196af4d5cfe11e263ce784cc336eaacec3e8351e73cc02339c2a98",
     "portable_file": "KAVAXOR_Portable.zip",
     "portable_url": "https://github.com/futurefinger/XsheildPublic/releases/download/v3.0.4/KAVAXOR_Portable.zip",
-    "portable_sha256": "8a9547a3ffc124487198b066a87c4709ac4730efca0591efc3900cd0018a0003",
-    "size": 55460568,
-    "setup_sha256": "388820288f9e6c9fff37e68d80d6126e6d3793e6d2251c6698c963c4f5f94366"
+    "portable_sha256": "39aadebc92ced200c183680ad4ed31f809cdccdfa185ab001c3eeedf0697e375",
+    "size": 55471832,
+    "setup_sha256": "539fd4c23e196af4d5cfe11e263ce784cc336eaacec3e8351e73cc02339c2a98"
 }
